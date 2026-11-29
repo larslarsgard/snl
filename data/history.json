@@ -15919,5 +15919,88 @@
         "url": "https://snl.no/tamasjek"
       }
     ]
+  },
+  "2026-11-29": {
+    "Mest lest i går": [
+      {
+        "category": "Kinas eldre historie",
+        "title": "den kinesiske mur",
+        "url": "https://snl.no/den_kinesiske_mur"
+      },
+      {
+        "category": "Østerrikes historie",
+        "title": "Elisabeth – keiserinne av Østerrike",
+        "url": "https://snl.no/Elisabeth_-_keiserinne_av_%C3%98sterrike"
+      },
+      {
+        "category": "Utstilling, organisering og kategorisering av kunstgjenstander",
+        "title": "verdens sju underverker",
+        "url": "https://snl.no/verdens_sju_underverker"
+      },
+      {
+        "category": "Sykdommer i nervesystemet",
+        "title": "Parkinsons sykdom",
+        "url": "https://sml.snl.no/Parkinsons_sykdom"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Norsk pop og rock",
+        "title": "Morten Harket",
+        "url": "https://snl.no/Morten_Harket"
+      },
+      {
+        "category": "Norsk pop og rock",
+        "title": "Helene Bøksle",
+        "url": "https://snl.no/Helene_B%C3%B8ksle"
+      },
+      {
+        "category": "Ukrainas historie",
+        "title": "Holodomor",
+        "url": "https://snl.no/Holodomor"
+      },
+      {
+        "category": "TV- og radioprogrammer",
+        "title": "Maskorama",
+        "url": "https://snl.no/Maskorama"
+      },
+      {
+        "category": "Geriatri",
+        "title": "delirium",
+        "url": "https://sml.snl.no/delirium"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "De ortodokse kirker",
+        "title": "Aleksij 1.",
+        "url": "https://snl.no/Aleksij_1."
+      },
+      {
+        "category": "Stavkirker",
+        "title": "Ringebu stavkirke",
+        "url": "https://snl.no/Ringebu_stavkirke"
+      },
+      {
+        "category": "Belgias franskspråklige litteratur",
+        "title": "Jean-Philippe Toussaint",
+        "url": "https://snl.no/Jean-Philippe_Toussaint"
+      },
+      {
+        "category": "Sosial boligbygging",
+        "title": "Sosial boligbygging i Norden",
+        "url": "https://snl.no/Sosial_boligbygging_i_Norden"
+      },
+      {
+        "category": "Sør-Afrikas samtidshistorie",
+        "title": "Sør-Afrikas historie etter 2009",
+        "url": "https://snl.no/S%C3%B8r-Afrikas_historie_etter_2009"
+      }
+    ]
   }
 }
