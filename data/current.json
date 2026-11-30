@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "categories": {
     "Mest lest i går": [
       {
@@ -13,41 +13,41 @@
         "url": "https://snl.no/Elisabeth_-_keiserinne_av_%C3%98sterrike"
       },
       {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
         "category": "Utstilling, organisering og kategorisering av kunstgjenstander",
         "title": "verdens sju underverker",
         "url": "https://snl.no/verdens_sju_underverker"
       },
       {
-        "category": "Sykdommer i nervesystemet",
-        "title": "Parkinsons sykdom",
-        "url": "https://sml.snl.no/Parkinsons_sykdom"
-      },
-      {
-        "category": "Norges historie fra 1940 til 1945",
-        "title": "Henry Rinnan",
-        "url": "https://snl.no/Henry_Rinnan"
+        "category": "Geriatri",
+        "title": "alkoholassosiert demens",
+        "url": "https://sml.snl.no/alkoholassosiert_demens"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Norsk pop og rock",
-        "title": "Morten Harket",
-        "url": "https://snl.no/Morten_Harket"
+        "category": "Visesang",
+        "title": "Kari Bremnes",
+        "url": "https://snl.no/Kari_Bremnes"
       },
       {
-        "category": "Norsk pop og rock",
-        "title": "Helene Bøksle",
-        "url": "https://snl.no/Helene_B%C3%B8ksle"
+        "category": "Kristne ritualer og symboler",
+        "title": "advent",
+        "url": "https://snl.no/advent"
+      },
+      {
+        "category": "Spanias historie",
+        "title": "Francisco Franco",
+        "url": "https://snl.no/Francisco_Franco"
       },
       {
         "category": "Ukrainas historie",
         "title": "Holodomor",
         "url": "https://snl.no/Holodomor"
-      },
-      {
-        "category": "TV- og radioprogrammer",
-        "title": "Maskorama",
-        "url": "https://snl.no/Maskorama"
       },
       {
         "category": "Geriatri",
@@ -57,29 +57,29 @@
     ],
     "Sørgelig lite lest": [
       {
-        "category": "De ortodokse kirker",
-        "title": "Aleksij 1.",
-        "url": "https://snl.no/Aleksij_1."
+        "category": "Motiver i bildende kunst",
+        "title": "død – bildekunst",
+        "url": "https://snl.no/d%C3%B8d_-_bildekunst"
       },
       {
-        "category": "Stavkirker",
-        "title": "Ringebu stavkirke",
-        "url": "https://snl.no/Ringebu_stavkirke"
+        "category": "Norske kunstinstitusjoner",
+        "title": "Kunstnernes Hus",
+        "url": "https://snl.no/Kunstnernes_Hus"
       },
       {
-        "category": "Belgias franskspråklige litteratur",
-        "title": "Jean-Philippe Toussaint",
-        "url": "https://snl.no/Jean-Philippe_Toussaint"
+        "category": "Polens samtidshistorie",
+        "title": "Aleksander Kwaśniewski",
+        "url": "https://snl.no/Aleksander_Kwa%C5%9Bniewski"
       },
       {
-        "category": "Sosial boligbygging",
-        "title": "Sosial boligbygging i Norden",
-        "url": "https://snl.no/Sosial_boligbygging_i_Norden"
+        "category": "Internasjonale fotografer og fotokunstnere",
+        "title": "Sebastião Salgado",
+        "url": "https://snl.no/Sebasti%C3%A3o_Salgado"
       },
       {
-        "category": "Sør-Afrikas samtidshistorie",
-        "title": "Sør-Afrikas historie etter 2009",
-        "url": "https://snl.no/S%C3%B8r-Afrikas_historie_etter_2009"
+        "category": "De forente arabiske emiraters historie",
+        "title": "De forente arabiske emiraters eldre historie",
+        "url": "https://snl.no/De_forente_arabiske_emiraters_eldre_historie"
       }
     ]
   }

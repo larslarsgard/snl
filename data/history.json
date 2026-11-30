@@ -16002,5 +16002,88 @@
         "url": "https://snl.no/S%C3%B8r-Afrikas_historie_etter_2009"
       }
     ]
+  },
+  "2026-11-30": {
+    "Mest lest i går": [
+      {
+        "category": "Kinas eldre historie",
+        "title": "den kinesiske mur",
+        "url": "https://snl.no/den_kinesiske_mur"
+      },
+      {
+        "category": "Østerrikes historie",
+        "title": "Elisabeth – keiserinne av Østerrike",
+        "url": "https://snl.no/Elisabeth_-_keiserinne_av_%C3%98sterrike"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Utstilling, organisering og kategorisering av kunstgjenstander",
+        "title": "verdens sju underverker",
+        "url": "https://snl.no/verdens_sju_underverker"
+      },
+      {
+        "category": "Geriatri",
+        "title": "alkoholassosiert demens",
+        "url": "https://sml.snl.no/alkoholassosiert_demens"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Visesang",
+        "title": "Kari Bremnes",
+        "url": "https://snl.no/Kari_Bremnes"
+      },
+      {
+        "category": "Kristne ritualer og symboler",
+        "title": "advent",
+        "url": "https://snl.no/advent"
+      },
+      {
+        "category": "Spanias historie",
+        "title": "Francisco Franco",
+        "url": "https://snl.no/Francisco_Franco"
+      },
+      {
+        "category": "Ukrainas historie",
+        "title": "Holodomor",
+        "url": "https://snl.no/Holodomor"
+      },
+      {
+        "category": "Geriatri",
+        "title": "delirium",
+        "url": "https://sml.snl.no/delirium"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Motiver i bildende kunst",
+        "title": "død – bildekunst",
+        "url": "https://snl.no/d%C3%B8d_-_bildekunst"
+      },
+      {
+        "category": "Norske kunstinstitusjoner",
+        "title": "Kunstnernes Hus",
+        "url": "https://snl.no/Kunstnernes_Hus"
+      },
+      {
+        "category": "Polens samtidshistorie",
+        "title": "Aleksander Kwaśniewski",
+        "url": "https://snl.no/Aleksander_Kwa%C5%9Bniewski"
+      },
+      {
+        "category": "Internasjonale fotografer og fotokunstnere",
+        "title": "Sebastião Salgado",
+        "url": "https://snl.no/Sebasti%C3%A3o_Salgado"
+      },
+      {
+        "category": "De forente arabiske emiraters historie",
+        "title": "De forente arabiske emiraters eldre historie",
+        "url": "https://snl.no/De_forente_arabiske_emiraters_eldre_historie"
+      }
+    ]
   }
 }
