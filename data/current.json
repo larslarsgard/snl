@@ -1,16 +1,11 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "categories": {
     "Mest lest i går": [
       {
-        "category": "Kinas eldre historie",
-        "title": "den kinesiske mur",
-        "url": "https://snl.no/den_kinesiske_mur"
-      },
-      {
-        "category": "Østerrikes historie",
-        "title": "Elisabeth – keiserinne av Østerrike",
-        "url": "https://snl.no/Elisabeth_-_keiserinne_av_%C3%98sterrike"
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
       },
       {
         "category": "Norges historie fra 1940 til 1945",
@@ -18,21 +13,26 @@
         "url": "https://snl.no/Henry_Rinnan"
       },
       {
-        "category": "Utstilling, organisering og kategorisering av kunstgjenstander",
-        "title": "verdens sju underverker",
-        "url": "https://snl.no/verdens_sju_underverker"
+        "category": "Den franske revolusjon",
+        "title": "den franske revolusjon",
+        "url": "https://snl.no/den_franske_revolusjon"
       },
       {
-        "category": "Geriatri",
-        "title": "alkoholassosiert demens",
-        "url": "https://sml.snl.no/alkoholassosiert_demens"
+        "category": "Jødedom",
+        "title": "jødedom",
+        "url": "https://snl.no/j%C3%B8dedom"
+      },
+      {
+        "category": "Hinduisme",
+        "title": "hinduisme",
+        "url": "https://snl.no/hinduisme"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Visesang",
-        "title": "Kari Bremnes",
-        "url": "https://snl.no/Kari_Bremnes"
+        "category": "Bakterier",
+        "title": "Klebsiella",
+        "url": "https://sml.snl.no/Klebsiella"
       },
       {
         "category": "Kristne ritualer og symboler",
@@ -45,41 +45,41 @@
         "url": "https://snl.no/Francisco_Franco"
       },
       {
-        "category": "Ukrainas historie",
-        "title": "Holodomor",
-        "url": "https://snl.no/Holodomor"
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig – viktige hendelser",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig_-_viktige_hendelser"
       },
       {
-        "category": "Geriatri",
-        "title": "delirium",
-        "url": "https://sml.snl.no/delirium"
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "julekalendere på TV",
+        "url": "https://snl.no/julekalendere_p%C3%A5_TV"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Motiver i bildende kunst",
-        "title": "død – bildekunst",
-        "url": "https://snl.no/d%C3%B8d_-_bildekunst"
+        "category": "Rucervus",
+        "title": "barasingha",
+        "url": "https://snl.no/barasingha"
       },
       {
-        "category": "Norske kunstinstitusjoner",
-        "title": "Kunstnernes Hus",
-        "url": "https://snl.no/Kunstnernes_Hus"
+        "category": "Buddhisme",
+        "title": "buddhistisk litteratur",
+        "url": "https://snl.no/buddhistisk_litteratur"
       },
       {
-        "category": "Polens samtidshistorie",
-        "title": "Aleksander Kwaśniewski",
-        "url": "https://snl.no/Aleksander_Kwa%C5%9Bniewski"
+        "category": "Nord-Amerikanske jazzutøvere og -ensembler, 1980 til i dag",
+        "title": "Robert Glasper",
+        "url": "https://snl.no/Robert_Glasper"
       },
       {
-        "category": "Internasjonale fotografer og fotokunstnere",
-        "title": "Sebastião Salgado",
-        "url": "https://snl.no/Sebasti%C3%A3o_Salgado"
+        "category": "Norske klassiske komponister og verker 1900–1950",
+        "title": "Signe Lund",
+        "url": "https://snl.no/Signe_Lund"
       },
       {
-        "category": "De forente arabiske emiraters historie",
-        "title": "De forente arabiske emiraters eldre historie",
-        "url": "https://snl.no/De_forente_arabiske_emiraters_eldre_historie"
+        "category": "Bahrains samtidshistorie",
+        "title": "Medier i Bahrain",
+        "url": "https://snl.no/Medier_i_Bahrain"
       }
     ]
   }
