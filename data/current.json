@@ -1,85 +1,85 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "categories": {
     "Mest lest i går": [
+      {
+        "category": "Nyere norsk litteratur",
+        "title": "Per Petterson",
+        "url": "https://snl.no/Per_Petterson"
+      },
       {
         "category": "Første verdenskrig",
         "title": "første verdenskrig",
         "url": "https://snl.no/f%C3%B8rste_verdenskrig"
       },
       {
-        "category": "Norges historie fra 1940 til 1945",
-        "title": "Henry Rinnan",
-        "url": "https://snl.no/Henry_Rinnan"
+        "category": "Kunstig intelligens",
+        "title": "kunstig intelligens",
+        "url": "https://snl.no/kunstig_intelligens"
       },
       {
-        "category": "Den franske revolusjon",
-        "title": "den franske revolusjon",
-        "url": "https://snl.no/den_franske_revolusjon"
+        "category": "Skriftspråksnormer i norsk",
+        "title": "nynorsk",
+        "url": "https://snl.no/nynorsk"
       },
       {
-        "category": "Jødedom",
-        "title": "jødedom",
-        "url": "https://snl.no/j%C3%B8dedom"
-      },
-      {
-        "category": "Hinduisme",
-        "title": "hinduisme",
-        "url": "https://snl.no/hinduisme"
+        "category": "Språkvitenskapens grunnbegreper",
+        "title": "språk",
+        "url": "https://snl.no/spr%C3%A5k"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Bakterier",
-        "title": "Klebsiella",
-        "url": "https://sml.snl.no/Klebsiella"
+        "category": "Internasjonale bedrifter og varemerker",
+        "title": "OpenAI",
+        "url": "https://snl.no/OpenAI"
       },
       {
-        "category": "Kristne ritualer og symboler",
-        "title": "advent",
-        "url": "https://snl.no/advent"
+        "category": "Personer i landbruket",
+        "title": "Jul Låg",
+        "url": "https://snl.no/Jul_L%C3%A5g"
       },
       {
-        "category": "Spanias historie",
-        "title": "Francisco Franco",
-        "url": "https://snl.no/Francisco_Franco"
+        "category": "Underholdningsartister",
+        "title": "Steinar Sagen",
+        "url": "https://snl.no/Steinar_Sagen"
       },
       {
-        "category": "Første verdenskrig",
-        "title": "første verdenskrig – viktige hendelser",
-        "url": "https://snl.no/f%C3%B8rste_verdenskrig_-_viktige_hendelser"
+        "category": "Fremmedord og lånord",
+        "title": "anglifisere",
+        "url": "https://snl.no/anglifisere"
       },
       {
-        "category": "Folkelige skikker og tradisjoner",
-        "title": "julekalendere på TV",
-        "url": "https://snl.no/julekalendere_p%C3%A5_TV"
+        "category": "Internasjonale dirigenter",
+        "title": "Mirga Gražinytė-Tyla",
+        "url": "https://snl.no/Mirga_Gra%C5%BEinyt%C4%97-Tyla"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Rucervus",
-        "title": "barasingha",
-        "url": "https://snl.no/barasingha"
+        "category": "Nordamerikansk nyere lyrikk",
+        "title": "John Ashbery",
+        "url": "https://snl.no/John_Ashbery"
       },
       {
-        "category": "Buddhisme",
-        "title": "buddhistisk litteratur",
-        "url": "https://snl.no/buddhistisk_litteratur"
+        "category": "1600-tallets filosofi",
+        "title": "Meditasjoner over filosofiens grunnlag",
+        "url": "https://snl.no/Meditasjoner_over_filosofiens_grunnlag"
       },
       {
-        "category": "Nord-Amerikanske jazzutøvere og -ensembler, 1980 til i dag",
-        "title": "Robert Glasper",
-        "url": "https://snl.no/Robert_Glasper"
+        "category": "Litterær sakprosa",
+        "title": "reiselitteratur",
+        "url": "https://snl.no/reiselitteratur"
       },
       {
-        "category": "Norske klassiske komponister og verker 1900–1950",
-        "title": "Signe Lund",
-        "url": "https://snl.no/Signe_Lund"
+        "category": "Tysk",
+        "title": "zimbrisk",
+        "url": "https://snl.no/zimbrisk"
       },
       {
-        "category": "Bahrains samtidshistorie",
-        "title": "Medier i Bahrain",
-        "url": "https://snl.no/Medier_i_Bahrain"
+        "category": "Svalbard",
+        "title": "The Northern Exploration Company",
+        "url": "https://snl.no/The_Northern_Exploration_Company"
       }
     ]
   }
