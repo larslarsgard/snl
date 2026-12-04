@@ -16251,5 +16251,88 @@
         "url": "https://snl.no/The_Northern_Exploration_Company"
       }
     ]
+  },
+  "2026-12-04": {
+    "Mest lest i går": [
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Merkedager og tradisjoner",
+        "title": "julekalender",
+        "url": "https://lille.snl.no/julekalender"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Biografier i Den norske kirke",
+        "title": "Gunnar Stålsett",
+        "url": "https://snl.no/Gunnar_St%C3%A5lsett"
+      },
+      {
+        "category": "Den franske revolusjon",
+        "title": "den franske revolusjon",
+        "url": "https://snl.no/den_franske_revolusjon"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Pattedyrs anatomi og fysiologi",
+        "title": "fettpukkel",
+        "url": "https://snl.no/fettpukkel"
+      },
+      {
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
+      },
+      {
+        "category": "Personer i landbruket",
+        "title": "Jul Låg",
+        "url": "https://snl.no/Jul_L%C3%A5g"
+      },
+      {
+        "category": "Salmesang",
+        "title": "Glade jul, hellige jul",
+        "url": "https://snl.no/Glade_jul,_hellige_jul"
+      },
+      {
+        "category": "Norsk lyrikk 1960–2000",
+        "title": "Jan Erik Vold",
+        "url": "https://snl.no/Jan_Erik_Vold"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Stavkirker",
+        "title": "Garmo stavkirke",
+        "url": "https://snl.no/Garmo_stavkirke"
+      },
+      {
+        "category": "Midtøstens gamle kulturer",
+        "title": "Gezer",
+        "url": "https://snl.no/Gezer"
+      },
+      {
+        "category": "Storbritannia og Nord-Irlands litteratur på 1800-tallet",
+        "title": "Margaret Oliphant",
+        "url": "https://snl.no/Margaret_Oliphant"
+      },
+      {
+        "category": "Jentenavn",
+        "title": "Gunnvor – kvinnenamn",
+        "url": "https://snl.no/Gunnvor_-_kvinnenamn"
+      },
+      {
+        "category": "Havrett",
+        "title": "havrettskonvensjonen",
+        "url": "https://snl.no/havrettskonvensjonen"
+      }
+    ]
   }
 }
