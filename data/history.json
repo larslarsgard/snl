@@ -16334,5 +16334,88 @@
         "url": "https://snl.no/havrettskonvensjonen"
       }
     ]
+  },
+  "2026-12-05": {
+    "Mest lest i går": [
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Politiske begreper",
+        "title": "kabinettsspørsmål",
+        "url": "https://snl.no/kabinettssp%C3%B8rsm%C3%A5l"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Nervesystemets anatomi",
+        "title": "epifysen",
+        "url": "https://sml.snl.no/epifysen"
+      },
+      {
+        "category": "Den franske revolusjon",
+        "title": "den franske revolusjon",
+        "url": "https://snl.no/den_franske_revolusjon"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Portugals litteratur",
+        "title": "Luís Vaz de Camões",
+        "url": "https://snl.no/Lu%C3%ADs_Vaz_de_Cam%C3%B5es"
+      },
+      {
+        "category": "Sveriges samtidshistorie",
+        "title": "Ebba Busch",
+        "url": "https://snl.no/Ebba_Busch"
+      },
+      {
+        "category": "Den norske kirke",
+        "title": "Kirkens Bymisjon",
+        "url": "https://snl.no/Kirkens_Bymisjon"
+      },
+      {
+        "category": "Håndball",
+        "title": "Ole Gustav Gjekstad",
+        "url": "https://snl.no/Ole_Gustav_Gjekstad"
+      },
+      {
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Kvantefysikk",
+        "title": "haglstøy",
+        "url": "https://snl.no/haglst%C3%B8y"
+      },
+      {
+        "category": "Tysklands litteratur på 1700-tallet",
+        "title": "Sophie Mereau",
+        "url": "https://snl.no/Sophie_Mereau"
+      },
+      {
+        "category": "Gårdsdrift",
+        "title": "onn",
+        "url": "https://snl.no/onn"
+      },
+      {
+        "category": "Postverk",
+        "title": "postkasse",
+        "url": "https://snl.no/postkasse"
+      },
+      {
+        "category": "De ortodokse kirker",
+        "title": "Den gresk-ortodokse kirke i Alexandria",
+        "url": "https://snl.no/Den_gresk-ortodokse_kirke_i_Alexandria"
+      }
+    ]
   }
 }
