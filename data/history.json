@@ -16417,5 +16417,88 @@
         "url": "https://snl.no/Den_gresk-ortodokse_kirke_i_Alexandria"
       }
     ]
+  },
+  "2026-12-06": {
+    "Mest lest i går": [
+      {
+        "category": "Politiske begreper",
+        "title": "kabinettsspørsmål",
+        "url": "https://snl.no/kabinettssp%C3%B8rsm%C3%A5l"
+      },
+      {
+        "category": "TV- og radioprogrammer",
+        "title": "Skal vi danse",
+        "url": "https://snl.no/Skal_vi_danse"
+      },
+      {
+        "category": "Norske klassiske sangere",
+        "title": "Lise Davidsen",
+        "url": "https://snl.no/Lise_Davidsen"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "julekalender",
+        "url": "https://snl.no/julekalender"
+      },
+      {
+        "category": "Østerrikes historie",
+        "title": "Elisabeth – keiserinne av Østerrike",
+        "url": "https://snl.no/Elisabeth_-_keiserinne_av_%C3%98sterrike"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Portugals litteratur",
+        "title": "Luís Vaz de Camões",
+        "url": "https://snl.no/Lu%C3%ADs_Vaz_de_Cam%C3%B5es"
+      },
+      {
+        "category": "Norske skuespillere",
+        "title": "Anders Danielsen Lie",
+        "url": "https://snl.no/Anders_Danielsen_Lie"
+      },
+      {
+        "category": "Norske politikere",
+        "title": "Ingrid Liland",
+        "url": "https://snl.no/Ingrid_Liland"
+      },
+      {
+        "category": "Kvantefysikk",
+        "title": "kvantedatamaskin",
+        "url": "https://snl.no/kvantedatamaskin"
+      },
+      {
+        "category": "Andorras geografi",
+        "title": "Andorra",
+        "url": "https://snl.no/Andorra"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Internasjonale tegnekunstnere",
+        "title": "John Flaxman",
+        "url": "https://snl.no/John_Flaxman"
+      },
+      {
+        "category": "Litterær sakprosa",
+        "title": "reiselitteratur",
+        "url": "https://snl.no/reiselitteratur"
+      },
+      {
+        "category": "Norske dialekter",
+        "title": "norske bymål",
+        "url": "https://snl.no/norske_bym%C3%A5l"
+      },
+      {
+        "category": "Semittiske språk",
+        "title": "mehrisk",
+        "url": "https://snl.no/mehrisk"
+      },
+      {
+        "category": "Russlands eldre historie",
+        "title": "Pjotr Tsjaadajev",
+        "url": "https://snl.no/Pjotr_Tsjaadajev"
+      }
+    ]
   }
 }

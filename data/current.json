@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "categories": {
     "Mest lest i går": [
-      {
-        "category": "Første verdenskrig",
-        "title": "første verdenskrig",
-        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
-      },
       {
         "category": "Politiske begreper",
         "title": "kabinettsspørsmål",
         "url": "https://snl.no/kabinettssp%C3%B8rsm%C3%A5l"
       },
       {
+        "category": "TV- og radioprogrammer",
+        "title": "Skal vi danse",
+        "url": "https://snl.no/Skal_vi_danse"
+      },
+      {
+        "category": "Norske klassiske sangere",
+        "title": "Lise Davidsen",
+        "url": "https://snl.no/Lise_Davidsen"
+      },
+      {
         "category": "Folkelige skikker og tradisjoner",
-        "title": "jul",
-        "url": "https://snl.no/jul"
+        "title": "julekalender",
+        "url": "https://snl.no/julekalender"
       },
       {
-        "category": "Nervesystemets anatomi",
-        "title": "epifysen",
-        "url": "https://sml.snl.no/epifysen"
-      },
-      {
-        "category": "Den franske revolusjon",
-        "title": "den franske revolusjon",
-        "url": "https://snl.no/den_franske_revolusjon"
+        "category": "Østerrikes historie",
+        "title": "Elisabeth – keiserinne av Østerrike",
+        "url": "https://snl.no/Elisabeth_-_keiserinne_av_%C3%98sterrike"
       }
     ],
     "Uvanlig mye lest": [
@@ -35,51 +35,51 @@
         "url": "https://snl.no/Lu%C3%ADs_Vaz_de_Cam%C3%B5es"
       },
       {
-        "category": "Sveriges samtidshistorie",
-        "title": "Ebba Busch",
-        "url": "https://snl.no/Ebba_Busch"
+        "category": "Norske skuespillere",
+        "title": "Anders Danielsen Lie",
+        "url": "https://snl.no/Anders_Danielsen_Lie"
       },
       {
-        "category": "Den norske kirke",
-        "title": "Kirkens Bymisjon",
-        "url": "https://snl.no/Kirkens_Bymisjon"
+        "category": "Norske politikere",
+        "title": "Ingrid Liland",
+        "url": "https://snl.no/Ingrid_Liland"
       },
       {
-        "category": "Håndball",
-        "title": "Ole Gustav Gjekstad",
-        "url": "https://snl.no/Ole_Gustav_Gjekstad"
+        "category": "Kvantefysikk",
+        "title": "kvantedatamaskin",
+        "url": "https://snl.no/kvantedatamaskin"
       },
       {
-        "category": "Norsk kjøkken",
-        "title": "sju slag",
-        "url": "https://snl.no/sju_slag"
+        "category": "Andorras geografi",
+        "title": "Andorra",
+        "url": "https://snl.no/Andorra"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Kvantefysikk",
-        "title": "haglstøy",
-        "url": "https://snl.no/haglst%C3%B8y"
+        "category": "Internasjonale tegnekunstnere",
+        "title": "John Flaxman",
+        "url": "https://snl.no/John_Flaxman"
       },
       {
-        "category": "Tysklands litteratur på 1700-tallet",
-        "title": "Sophie Mereau",
-        "url": "https://snl.no/Sophie_Mereau"
+        "category": "Litterær sakprosa",
+        "title": "reiselitteratur",
+        "url": "https://snl.no/reiselitteratur"
       },
       {
-        "category": "Gårdsdrift",
-        "title": "onn",
-        "url": "https://snl.no/onn"
+        "category": "Norske dialekter",
+        "title": "norske bymål",
+        "url": "https://snl.no/norske_bym%C3%A5l"
       },
       {
-        "category": "Postverk",
-        "title": "postkasse",
-        "url": "https://snl.no/postkasse"
+        "category": "Semittiske språk",
+        "title": "mehrisk",
+        "url": "https://snl.no/mehrisk"
       },
       {
-        "category": "De ortodokse kirker",
-        "title": "Den gresk-ortodokse kirke i Alexandria",
-        "url": "https://snl.no/Den_gresk-ortodokse_kirke_i_Alexandria"
+        "category": "Russlands eldre historie",
+        "title": "Pjotr Tsjaadajev",
+        "url": "https://snl.no/Pjotr_Tsjaadajev"
       }
     ]
   }
