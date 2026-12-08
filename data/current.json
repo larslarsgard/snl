@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "categories": {
     "Mest lest i går": [
       {
@@ -8,41 +8,31 @@
         "url": "https://snl.no/kabinettssp%C3%B8rsm%C3%A5l"
       },
       {
-        "category": "Russiske føderasjonssubjekter",
-        "title": "Kaliningrad – fylke",
-        "url": "https://snl.no/Kaliningrad_-_fylke"
-      },
-      {
-        "category": "Underekstremitetene",
-        "title": "hamstrings",
-        "url": "https://sml.snl.no/hamstrings"
-      },
-      {
-        "category": "Internasjonale dirigenter",
-        "title": "Herbert Blomstedt",
-        "url": "https://snl.no/Herbert_Blomstedt"
-      },
-      {
         "category": "Norske politikere",
         "title": "Ingrid Liland",
         "url": "https://snl.no/Ingrid_Liland"
+      },
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Jødedom",
+        "title": "jødedom",
+        "url": "https://snl.no/j%C3%B8dedom"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Håndball",
-        "title": "Ole Gustav Gjekstad",
-        "url": "https://snl.no/Ole_Gustav_Gjekstad"
-      },
-      {
-        "category": "Portugals litteratur",
-        "title": "Luís Vaz de Camões",
-        "url": "https://snl.no/Lu%C3%ADs_Vaz_de_Cam%C3%B5es"
-      },
-      {
-        "category": "Russlands geografi",
-        "title": "Kaliningrad – by",
-        "url": "https://snl.no/Kaliningrad_-_by"
+        "category": "Internasjonale dirigenter",
+        "title": "Herbert Blomstedt",
+        "url": "https://snl.no/Herbert_Blomstedt"
       },
       {
         "category": "Norsk kjøkken",
@@ -50,36 +40,46 @@
         "url": "https://snl.no/sju_slag"
       },
       {
-        "category": "Løp",
-        "title": "Ingrid Kristiansen",
-        "url": "https://snl.no/Ingrid_Kristiansen"
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "juletre",
+        "url": "https://snl.no/juletre"
+      },
+      {
+        "category": "Helgener",
+        "title": "Nikolaus den hellige",
+        "url": "https://snl.no/Nikolaus_den_hellige"
+      },
+      {
+        "category": "Folketro",
+        "title": "julenissen",
+        "url": "https://snl.no/julenissen"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Fotohistoriske biografier",
-        "title": "Eugène Atget",
-        "url": "https://snl.no/Eug%C3%A8ne_Atget"
+        "category": "Storbritannia og Nord-Irlands litteratur på 1600-tallet",
+        "title": "Cymbeline",
+        "url": "https://snl.no/Cymbeline"
       },
       {
-        "category": "Hogstformer",
-        "title": "hogst",
-        "url": "https://snl.no/hogst"
+        "category": "Plantesykdommer",
+        "title": "ertevisnesjuke",
+        "url": "https://snl.no/ertevisnesjuke"
       },
       {
-        "category": "Norske sakprosaforfattere",
-        "title": "Hilbrandt Meyer",
-        "url": "https://snl.no/Hilbrandt_Meyer"
+        "category": "Musikkterapi",
+        "title": "musikkterapi",
+        "url": "https://snl.no/musikkterapi"
       },
       {
-        "category": "Hogstformer",
-        "title": "tynning – skogbruk",
-        "url": "https://snl.no/tynning_-_skogbruk"
+        "category": "Leksikonfag",
+        "title": "Gyldendals konversasjonsleksikon",
+        "url": "https://snl.no/Gyldendals_konversasjonsleksikon"
       },
       {
-        "category": "Internasjonale klassiske instrumentalister",
-        "title": "Wilma Neruda",
-        "url": "https://snl.no/Wilma_Neruda"
+        "category": "Kjøkkenredskaper",
+        "title": "mandolin – kjøkkenredskap",
+        "url": "https://snl.no/mandolin_-_kj%C3%B8kkenredskap"
       }
     ]
   }

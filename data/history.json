@@ -16583,5 +16583,88 @@
         "url": "https://snl.no/Wilma_Neruda"
       }
     ]
+  },
+  "2026-12-08": {
+    "Mest lest i går": [
+      {
+        "category": "Politiske begreper",
+        "title": "kabinettsspørsmål",
+        "url": "https://snl.no/kabinettssp%C3%B8rsm%C3%A5l"
+      },
+      {
+        "category": "Norske politikere",
+        "title": "Ingrid Liland",
+        "url": "https://snl.no/Ingrid_Liland"
+      },
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Jødedom",
+        "title": "jødedom",
+        "url": "https://snl.no/j%C3%B8dedom"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Internasjonale dirigenter",
+        "title": "Herbert Blomstedt",
+        "url": "https://snl.no/Herbert_Blomstedt"
+      },
+      {
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "juletre",
+        "url": "https://snl.no/juletre"
+      },
+      {
+        "category": "Helgener",
+        "title": "Nikolaus den hellige",
+        "url": "https://snl.no/Nikolaus_den_hellige"
+      },
+      {
+        "category": "Folketro",
+        "title": "julenissen",
+        "url": "https://snl.no/julenissen"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Storbritannia og Nord-Irlands litteratur på 1600-tallet",
+        "title": "Cymbeline",
+        "url": "https://snl.no/Cymbeline"
+      },
+      {
+        "category": "Plantesykdommer",
+        "title": "ertevisnesjuke",
+        "url": "https://snl.no/ertevisnesjuke"
+      },
+      {
+        "category": "Musikkterapi",
+        "title": "musikkterapi",
+        "url": "https://snl.no/musikkterapi"
+      },
+      {
+        "category": "Leksikonfag",
+        "title": "Gyldendals konversasjonsleksikon",
+        "url": "https://snl.no/Gyldendals_konversasjonsleksikon"
+      },
+      {
+        "category": "Kjøkkenredskaper",
+        "title": "mandolin – kjøkkenredskap",
+        "url": "https://snl.no/mandolin_-_kj%C3%B8kkenredskap"
+      }
+    ]
   }
 }
