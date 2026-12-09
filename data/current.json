@@ -1,16 +1,11 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "categories": {
     "Mest lest i går": [
       {
-        "category": "Politiske begreper",
-        "title": "kabinettsspørsmål",
-        "url": "https://snl.no/kabinettssp%C3%B8rsm%C3%A5l"
-      },
-      {
-        "category": "Norske politikere",
-        "title": "Ingrid Liland",
-        "url": "https://snl.no/Ingrid_Liland"
+        "category": "Pensjon",
+        "title": "hybridpensjon",
+        "url": "https://snl.no/hybridpensjon"
       },
       {
         "category": "Første verdenskrig",
@@ -18,68 +13,73 @@
         "url": "https://snl.no/f%C3%B8rste_verdenskrig"
       },
       {
+        "category": "Tyske delstater",
+        "title": "Sachsen-Anhalt",
+        "url": "https://snl.no/Sachsen-Anhalt"
+      },
+      {
         "category": "Folkelige skikker og tradisjoner",
         "title": "jul",
         "url": "https://snl.no/jul"
       },
       {
-        "category": "Jødedom",
-        "title": "jødedom",
-        "url": "https://snl.no/j%C3%B8dedom"
+        "category": "Nord-Makedonias geografi",
+        "title": "Nord-Makedonia",
+        "url": "https://snl.no/Nord-Makedonia"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Internasjonale dirigenter",
-        "title": "Herbert Blomstedt",
-        "url": "https://snl.no/Herbert_Blomstedt"
+        "category": "Nyere norsk lyrikk",
+        "title": "Karoline Brændjord",
+        "url": "https://snl.no/Karoline_Br%C3%A6ndjord"
       },
       {
-        "category": "Norsk kjøkken",
-        "title": "sju slag",
-        "url": "https://snl.no/sju_slag"
+        "category": "Biografier i norsk næringslivshistorie",
+        "title": "Jørgine Boomer",
+        "url": "https://snl.no/J%C3%B8rgine_Boomer"
       },
       {
-        "category": "Folkelige skikker og tradisjoner",
-        "title": "juletre",
-        "url": "https://snl.no/juletre"
+        "category": "Begreper i populærmusikk",
+        "title": "julesanger",
+        "url": "https://snl.no/julesanger"
       },
       {
-        "category": "Helgener",
-        "title": "Nikolaus den hellige",
-        "url": "https://snl.no/Nikolaus_den_hellige"
+        "category": "Verdenshavene",
+        "title": "Skagerrak",
+        "url": "https://snl.no/Skagerrak"
       },
       {
-        "category": "Folketro",
-        "title": "julenissen",
-        "url": "https://snl.no/julenissen"
+        "category": "Rettskildelære",
+        "title": "rettskildeprinsipper",
+        "url": "https://snl.no/rettskildeprinsipper"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Storbritannia og Nord-Irlands litteratur på 1600-tallet",
-        "title": "Cymbeline",
-        "url": "https://snl.no/Cymbeline"
+        "category": "Argentinas litteratur",
+        "title": "Adolfo Bioy Casares",
+        "url": "https://snl.no/Adolfo_Bioy_Casares"
       },
       {
-        "category": "Plantesykdommer",
-        "title": "ertevisnesjuke",
-        "url": "https://snl.no/ertevisnesjuke"
+        "category": "Israels samtidshistorie",
+        "title": "Ariel Sharon",
+        "url": "https://snl.no/Ariel_Sharon"
       },
       {
-        "category": "Musikkterapi",
-        "title": "musikkterapi",
-        "url": "https://snl.no/musikkterapi"
+        "category": "Tidligere aviser på Østlandet",
+        "title": "Ugeblad for Fredrikstad, Sarpsborg og omegn",
+        "url": "https://snl.no/Ugeblad_for_Fredrikstad,_Sarpsborg_og_omegn"
       },
       {
-        "category": "Leksikonfag",
-        "title": "Gyldendals konversasjonsleksikon",
-        "url": "https://snl.no/Gyldendals_konversasjonsleksikon"
+        "category": "Tysklands nyere litteratur",
+        "title": "Katerina Poladjan",
+        "url": "https://snl.no/Katerina_Poladjan"
       },
       {
-        "category": "Kjøkkenredskaper",
-        "title": "mandolin – kjøkkenredskap",
-        "url": "https://snl.no/mandolin_-_kj%C3%B8kkenredskap"
+        "category": "Lokalforvaltning",
+        "title": "Kommunereformen på 1960-tallet – Schei-komiteen",
+        "url": "https://snl.no/Kommunereformen_p%C3%A5_1960-tallet_-_Schei-komiteen"
       }
     ]
   }
