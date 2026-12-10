@@ -16749,5 +16749,88 @@
         "url": "https://snl.no/Kommunereformen_p%C3%A5_1960-tallet_-_Schei-komiteen"
       }
     ]
+  },
+  "2026-12-10": {
+    "Mest lest i går": [
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Sykdommer i nervesystemet",
+        "title": "Guillain-Barré-syndrom",
+        "url": "https://sml.snl.no/Guillain-Barr%C3%A9-syndrom"
+      },
+      {
+        "category": "Merkedager",
+        "title": "luciadagen",
+        "url": "https://snl.no/luciadagen"
+      },
+      {
+        "category": "Jemens samtidshistorie",
+        "title": "Houthi-bevegelsen",
+        "url": "https://snl.no/Houthi-bevegelsen"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Byer og områder i Frankrike",
+        "title": "Lens – by i Frankrike",
+        "url": "https://snl.no/Lens_-_by_i_Frankrike"
+      },
+      {
+        "category": "Vesener i folketroen",
+        "title": "Lussi",
+        "url": "https://snl.no/Lussi"
+      },
+      {
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
+      },
+      {
+        "category": "Helgener",
+        "title": "Lucia – helgen",
+        "url": "https://snl.no/Lucia_-_helgen"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "juletre",
+        "url": "https://snl.no/juletre"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Stavkirker",
+        "title": "Kaupanger stavkirke",
+        "url": "https://snl.no/Kaupanger_stavkirke"
+      },
+      {
+        "category": "Nyveiv",
+        "title": "Public Image Ltd.",
+        "url": "https://snl.no/Public_Image_Ltd."
+      },
+      {
+        "category": "Sovjetunionens historie",
+        "title": "Inessa Armand",
+        "url": "https://snl.no/Inessa_Armand"
+      },
+      {
+        "category": "Termer og begreper i idrett",
+        "title": "breddeidrett",
+        "url": "https://snl.no/breddeidrett"
+      },
+      {
+        "category": "Tidligere aviser på Vestlandet",
+        "title": "Sogns Tidende",
+        "url": "https://snl.no/Sogns_Tidende"
+      }
+    ]
   }
 }
