@@ -16832,5 +16832,88 @@
         "url": "https://snl.no/Sogns_Tidende"
       }
     ]
+  },
+  "2026-12-11": {
+    "Mest lest i går": [
+      {
+        "category": "Politisk teori",
+        "title": "GAL-TAN",
+        "url": "https://snl.no/GAL-TAN"
+      },
+      {
+        "category": "Menneskerettigheter",
+        "title": "Navi Pillay",
+        "url": "https://snl.no/Navi_Pillay"
+      },
+      {
+        "category": "Internasjonal teknologi- og industrihistorie",
+        "title": "Alfred Nobel",
+        "url": "https://snl.no/Alfred_Nobel"
+      },
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Kristtornslekta",
+        "title": "Ilex",
+        "url": "https://snl.no/Ilex"
+      },
+      {
+        "category": "Østerrikes litteratur på 1700- og 1800-tallet",
+        "title": "Bertha von Suttner",
+        "url": "https://snl.no/Bertha_von_Suttner"
+      },
+      {
+        "category": "Jødeforfølgelse i moderne tid",
+        "title": "Den kristne antijudaismen",
+        "url": "https://snl.no/Den_kristne_antijudaismen"
+      },
+      {
+        "category": "Videreføring av Norsk kunstnerleksikon, nye biografier",
+        "title": "Iver Jåks",
+        "url": "https://snl.no/Iver_J%C3%A5ks"
+      },
+      {
+        "category": "Merkedager",
+        "title": "luciadagen",
+        "url": "https://snl.no/luciadagen"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Fremmedord og lånord",
+        "title": "ballhornisere",
+        "url": "https://snl.no/ballhornisere"
+      },
+      {
+        "category": "Postimpresjonisme, symbolisme og art nouveau",
+        "title": "Johan Johansson",
+        "url": "https://snl.no/Johan_Johansson"
+      },
+      {
+        "category": "Jernbanebiografier",
+        "title": "Lorentz Henrik Müller Segelcke",
+        "url": "https://snl.no/Lorentz_Henrik_M%C3%BCller_Segelcke"
+      },
+      {
+        "category": "Renessansens arkitekturhistorie",
+        "title": "Vatikanpalasset",
+        "url": "https://snl.no/Vatikanpalasset"
+      },
+      {
+        "category": "Interstellart stoff",
+        "title": "stjernedannelse",
+        "url": "https://snl.no/stjernedannelse"
+      }
+    ]
   }
 }
