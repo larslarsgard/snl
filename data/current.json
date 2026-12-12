@@ -1,21 +1,16 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "categories": {
     "Mest lest i går": [
       {
-        "category": "Politisk teori",
-        "title": "GAL-TAN",
-        "url": "https://snl.no/GAL-TAN"
+        "category": "Merkedager",
+        "title": "luciadagen",
+        "url": "https://snl.no/luciadagen"
       },
       {
-        "category": "Menneskerettigheter",
-        "title": "Navi Pillay",
-        "url": "https://snl.no/Navi_Pillay"
-      },
-      {
-        "category": "Internasjonal teknologi- og industrihistorie",
-        "title": "Alfred Nobel",
-        "url": "https://snl.no/Alfred_Nobel"
+        "category": "Helgener",
+        "title": "Lucia – helgen",
+        "url": "https://snl.no/Lucia_-_helgen"
       },
       {
         "category": "Første verdenskrig",
@@ -26,60 +21,65 @@
         "category": "Folkelige skikker og tradisjoner",
         "title": "jul",
         "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Menneskerettigheter",
+        "title": "Navi Pillay",
+        "url": "https://snl.no/Navi_Pillay"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Kristtornslekta",
-        "title": "Ilex",
-        "url": "https://snl.no/Ilex"
+        "category": "Israels samtidshistorie",
+        "title": "Gadi Eisenkot",
+        "url": "https://snl.no/Gadi_Eisenkot"
       },
       {
-        "category": "Østerrikes litteratur på 1700- og 1800-tallet",
-        "title": "Bertha von Suttner",
-        "url": "https://snl.no/Bertha_von_Suttner"
+        "category": "Nyklassisisme i bildende kunst",
+        "title": "John Singleton Copley",
+        "url": "https://snl.no/John_Singleton_Copley"
       },
       {
-        "category": "Jødeforfølgelse i moderne tid",
-        "title": "Den kristne antijudaismen",
-        "url": "https://snl.no/Den_kristne_antijudaismen"
+        "category": "Tobakk",
+        "title": "dekkblad – på sigar",
+        "url": "https://snl.no/dekkblad_-_p%C3%A5_sigar"
       },
       {
-        "category": "Videreføring av Norsk kunstnerleksikon, nye biografier",
-        "title": "Iver Jåks",
-        "url": "https://snl.no/Iver_J%C3%A5ks"
+        "category": "Norsk pop og rock",
+        "title": "Sputnik – artist",
+        "url": "https://snl.no/Sputnik_-_artist"
       },
       {
-        "category": "Merkedager",
-        "title": "luciadagen",
-        "url": "https://snl.no/luciadagen"
+        "category": "Nyveiv",
+        "title": "The Aller Værste!",
+        "url": "https://snl.no/The_Aller_V%C3%A6rste!"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Fremmedord og lånord",
-        "title": "ballhornisere",
-        "url": "https://snl.no/ballhornisere"
+        "category": "Klassisk musikk i barokken",
+        "title": "generalbass",
+        "url": "https://snl.no/generalbass"
       },
       {
-        "category": "Postimpresjonisme, symbolisme og art nouveau",
-        "title": "Johan Johansson",
-        "url": "https://snl.no/Johan_Johansson"
+        "category": "Malis litteratur",
+        "title": "Ibrahima Ly",
+        "url": "https://snl.no/Ibrahima_Ly"
       },
       {
-        "category": "Jernbanebiografier",
-        "title": "Lorentz Henrik Müller Segelcke",
-        "url": "https://snl.no/Lorentz_Henrik_M%C3%BCller_Segelcke"
+        "category": "Fly- og helikopterprodusenter",
+        "title": "Westland Aircraft",
+        "url": "https://snl.no/Westland_Aircraft"
       },
       {
-        "category": "Renessansens arkitekturhistorie",
-        "title": "Vatikanpalasset",
-        "url": "https://snl.no/Vatikanpalasset"
+        "category": "Kartografi",
+        "title": "kompassrose",
+        "url": "https://snl.no/kompassrose"
       },
       {
-        "category": "Interstellart stoff",
-        "title": "stjernedannelse",
-        "url": "https://snl.no/stjernedannelse"
+        "category": "Middelalderkunstnere",
+        "title": "Duccio",
+        "url": "https://snl.no/Duccio"
       }
     ]
   }

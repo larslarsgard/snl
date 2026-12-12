@@ -16915,5 +16915,88 @@
         "url": "https://snl.no/stjernedannelse"
       }
     ]
+  },
+  "2026-12-12": {
+    "Mest lest i går": [
+      {
+        "category": "Merkedager",
+        "title": "luciadagen",
+        "url": "https://snl.no/luciadagen"
+      },
+      {
+        "category": "Helgener",
+        "title": "Lucia – helgen",
+        "url": "https://snl.no/Lucia_-_helgen"
+      },
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Menneskerettigheter",
+        "title": "Navi Pillay",
+        "url": "https://snl.no/Navi_Pillay"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Israels samtidshistorie",
+        "title": "Gadi Eisenkot",
+        "url": "https://snl.no/Gadi_Eisenkot"
+      },
+      {
+        "category": "Nyklassisisme i bildende kunst",
+        "title": "John Singleton Copley",
+        "url": "https://snl.no/John_Singleton_Copley"
+      },
+      {
+        "category": "Tobakk",
+        "title": "dekkblad – på sigar",
+        "url": "https://snl.no/dekkblad_-_p%C3%A5_sigar"
+      },
+      {
+        "category": "Norsk pop og rock",
+        "title": "Sputnik – artist",
+        "url": "https://snl.no/Sputnik_-_artist"
+      },
+      {
+        "category": "Nyveiv",
+        "title": "The Aller Værste!",
+        "url": "https://snl.no/The_Aller_V%C3%A6rste!"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Klassisk musikk i barokken",
+        "title": "generalbass",
+        "url": "https://snl.no/generalbass"
+      },
+      {
+        "category": "Malis litteratur",
+        "title": "Ibrahima Ly",
+        "url": "https://snl.no/Ibrahima_Ly"
+      },
+      {
+        "category": "Fly- og helikopterprodusenter",
+        "title": "Westland Aircraft",
+        "url": "https://snl.no/Westland_Aircraft"
+      },
+      {
+        "category": "Kartografi",
+        "title": "kompassrose",
+        "url": "https://snl.no/kompassrose"
+      },
+      {
+        "category": "Middelalderkunstnere",
+        "title": "Duccio",
+        "url": "https://snl.no/Duccio"
+      }
+    ]
   }
 }
