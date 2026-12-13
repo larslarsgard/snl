@@ -16998,5 +16998,88 @@
         "url": "https://snl.no/Duccio"
       }
     ]
+  },
+  "2026-12-13": {
+    "Mest lest i går": [
+      {
+        "category": "Merkedager",
+        "title": "luciadagen",
+        "url": "https://snl.no/luciadagen"
+      },
+      {
+        "category": "Norske politikere",
+        "title": "Ingrid Liland",
+        "url": "https://snl.no/Ingrid_Liland"
+      },
+      {
+        "category": "TV- og radioprogrammer",
+        "title": "Skal vi danse",
+        "url": "https://snl.no/Skal_vi_danse"
+      },
+      {
+        "category": "Helgener",
+        "title": "Lucia – helgen",
+        "url": "https://snl.no/Lucia_-_helgen"
+      },
+      {
+        "category": "Serbias samtidshistorie",
+        "title": "Serbia",
+        "url": "https://snl.no/Serbia"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Tradisjonsplagg",
+        "title": "kravatt",
+        "url": "https://snl.no/kravatt"
+      },
+      {
+        "category": "Internasjonal pop og rock",
+        "title": "Wham!",
+        "url": "https://snl.no/Wham!"
+      },
+      {
+        "category": "Tobakk",
+        "title": "dekkblad – på sigar",
+        "url": "https://snl.no/dekkblad_-_p%C3%A5_sigar"
+      },
+      {
+        "category": "Internasjonal pop og rock",
+        "title": "George Michael",
+        "url": "https://snl.no/George_Michael"
+      },
+      {
+        "category": "Mandrillus",
+        "title": "mandrill",
+        "url": "https://snl.no/mandrill"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Internasjonale tegnekunstnere",
+        "title": "Herluf Jensenius",
+        "url": "https://snl.no/Herluf_Jensenius"
+      },
+      {
+        "category": "Stavkirker",
+        "title": "Nore stavkirke",
+        "url": "https://snl.no/Nore_stavkirke"
+      },
+      {
+        "category": "Litteraturtidsskrifter",
+        "title": "Syn og Segn",
+        "url": "https://snl.no/Syn_og_Segn"
+      },
+      {
+        "category": "Eswatinis samtidshistorie",
+        "title": "Eswatinis politiske system",
+        "url": "https://snl.no/Eswatinis_politiske_system"
+      },
+      {
+        "category": "Malawis samtidshistorie",
+        "title": "Malawis utenrikspolitikk",
+        "url": "https://snl.no/Malawis_utenrikspolitikk"
+      }
+    ]
   }
 }

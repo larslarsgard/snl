@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "categories": {
     "Mest lest i går": [
       {
@@ -8,36 +8,36 @@
         "url": "https://snl.no/luciadagen"
       },
       {
+        "category": "Norske politikere",
+        "title": "Ingrid Liland",
+        "url": "https://snl.no/Ingrid_Liland"
+      },
+      {
+        "category": "TV- og radioprogrammer",
+        "title": "Skal vi danse",
+        "url": "https://snl.no/Skal_vi_danse"
+      },
+      {
         "category": "Helgener",
         "title": "Lucia – helgen",
         "url": "https://snl.no/Lucia_-_helgen"
       },
       {
-        "category": "Første verdenskrig",
-        "title": "første verdenskrig",
-        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
-      },
-      {
-        "category": "Folkelige skikker og tradisjoner",
-        "title": "jul",
-        "url": "https://snl.no/jul"
-      },
-      {
-        "category": "Menneskerettigheter",
-        "title": "Navi Pillay",
-        "url": "https://snl.no/Navi_Pillay"
+        "category": "Serbias samtidshistorie",
+        "title": "Serbia",
+        "url": "https://snl.no/Serbia"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Israels samtidshistorie",
-        "title": "Gadi Eisenkot",
-        "url": "https://snl.no/Gadi_Eisenkot"
+        "category": "Tradisjonsplagg",
+        "title": "kravatt",
+        "url": "https://snl.no/kravatt"
       },
       {
-        "category": "Nyklassisisme i bildende kunst",
-        "title": "John Singleton Copley",
-        "url": "https://snl.no/John_Singleton_Copley"
+        "category": "Internasjonal pop og rock",
+        "title": "Wham!",
+        "url": "https://snl.no/Wham!"
       },
       {
         "category": "Tobakk",
@@ -45,41 +45,41 @@
         "url": "https://snl.no/dekkblad_-_p%C3%A5_sigar"
       },
       {
-        "category": "Norsk pop og rock",
-        "title": "Sputnik – artist",
-        "url": "https://snl.no/Sputnik_-_artist"
+        "category": "Internasjonal pop og rock",
+        "title": "George Michael",
+        "url": "https://snl.no/George_Michael"
       },
       {
-        "category": "Nyveiv",
-        "title": "The Aller Værste!",
-        "url": "https://snl.no/The_Aller_V%C3%A6rste!"
+        "category": "Mandrillus",
+        "title": "mandrill",
+        "url": "https://snl.no/mandrill"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Klassisk musikk i barokken",
-        "title": "generalbass",
-        "url": "https://snl.no/generalbass"
+        "category": "Internasjonale tegnekunstnere",
+        "title": "Herluf Jensenius",
+        "url": "https://snl.no/Herluf_Jensenius"
       },
       {
-        "category": "Malis litteratur",
-        "title": "Ibrahima Ly",
-        "url": "https://snl.no/Ibrahima_Ly"
+        "category": "Stavkirker",
+        "title": "Nore stavkirke",
+        "url": "https://snl.no/Nore_stavkirke"
       },
       {
-        "category": "Fly- og helikopterprodusenter",
-        "title": "Westland Aircraft",
-        "url": "https://snl.no/Westland_Aircraft"
+        "category": "Litteraturtidsskrifter",
+        "title": "Syn og Segn",
+        "url": "https://snl.no/Syn_og_Segn"
       },
       {
-        "category": "Kartografi",
-        "title": "kompassrose",
-        "url": "https://snl.no/kompassrose"
+        "category": "Eswatinis samtidshistorie",
+        "title": "Eswatinis politiske system",
+        "url": "https://snl.no/Eswatinis_politiske_system"
       },
       {
-        "category": "Middelalderkunstnere",
-        "title": "Duccio",
-        "url": "https://snl.no/Duccio"
+        "category": "Malawis samtidshistorie",
+        "title": "Malawis utenrikspolitikk",
+        "url": "https://snl.no/Malawis_utenrikspolitikk"
       }
     ]
   }
