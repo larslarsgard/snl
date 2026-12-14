@@ -17081,5 +17081,88 @@
         "url": "https://snl.no/Malawis_utenrikspolitikk"
       }
     ]
+  },
+  "2026-12-14": {
+    "Mest lest i går": [
+      {
+        "category": "Merkedager",
+        "title": "luciadagen",
+        "url": "https://snl.no/luciadagen"
+      },
+      {
+        "category": "Helgener",
+        "title": "Lucia – helgen",
+        "url": "https://snl.no/Lucia_-_helgen"
+      },
+      {
+        "category": "Vesener i folketroen",
+        "title": "Lussi",
+        "url": "https://snl.no/Lussi"
+      },
+      {
+        "category": "Internasjonale organisasjoner",
+        "title": "G20",
+        "url": "https://snl.no/G20"
+      },
+      {
+        "category": "Norsk fotball",
+        "title": "norske seriemestere i fotball",
+        "url": "https://snl.no/norske_seriemestere_i_fotball"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Bakverk og baking",
+        "title": "lussekatter",
+        "url": "https://snl.no/lussekatter"
+      },
+      {
+        "category": "Merkedager",
+        "title": "Lucia-sangen",
+        "url": "https://snl.no/Lucia-sangen"
+      },
+      {
+        "category": "Nordland",
+        "title": "Vestfjorden",
+        "url": "https://snl.no/Vestfjorden"
+      },
+      {
+        "category": "Tobakk",
+        "title": "dekkblad – på sigar",
+        "url": "https://snl.no/dekkblad_-_p%C3%A5_sigar"
+      },
+      {
+        "category": "Mandrillus",
+        "title": "mandrill",
+        "url": "https://snl.no/mandrill"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Haitis litteratur",
+        "title": "Jacques Stephen Alexis",
+        "url": "https://snl.no/Jacques_Stephen_Alexis"
+      },
+      {
+        "category": "Energetiske materialer og sprengningsteknikk",
+        "title": "eksplosjon",
+        "url": "https://snl.no/eksplosjon"
+      },
+      {
+        "category": "IT-historie",
+        "title": "Studiemøtet elektronikk og data",
+        "url": "https://snl.no/Studiem%C3%B8tet_elektronikk_og_data"
+      },
+      {
+        "category": "Iraks historie",
+        "title": "Iraks samtidshistorie",
+        "url": "https://snl.no/Iraks_samtidshistorie"
+      },
+      {
+        "category": "Virvelløse dyrs anatomi og fysiologi",
+        "title": "springgaffel",
+        "url": "https://snl.no/springgaffel"
+      }
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "categories": {
     "Mest lest i går": [
       {
@@ -8,46 +8,46 @@
         "url": "https://snl.no/luciadagen"
       },
       {
-        "category": "Norske politikere",
-        "title": "Ingrid Liland",
-        "url": "https://snl.no/Ingrid_Liland"
-      },
-      {
-        "category": "TV- og radioprogrammer",
-        "title": "Skal vi danse",
-        "url": "https://snl.no/Skal_vi_danse"
-      },
-      {
         "category": "Helgener",
         "title": "Lucia – helgen",
         "url": "https://snl.no/Lucia_-_helgen"
       },
       {
-        "category": "Serbias samtidshistorie",
-        "title": "Serbia",
-        "url": "https://snl.no/Serbia"
+        "category": "Vesener i folketroen",
+        "title": "Lussi",
+        "url": "https://snl.no/Lussi"
+      },
+      {
+        "category": "Internasjonale organisasjoner",
+        "title": "G20",
+        "url": "https://snl.no/G20"
+      },
+      {
+        "category": "Norsk fotball",
+        "title": "norske seriemestere i fotball",
+        "url": "https://snl.no/norske_seriemestere_i_fotball"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Tradisjonsplagg",
-        "title": "kravatt",
-        "url": "https://snl.no/kravatt"
+        "category": "Bakverk og baking",
+        "title": "lussekatter",
+        "url": "https://snl.no/lussekatter"
       },
       {
-        "category": "Internasjonal pop og rock",
-        "title": "Wham!",
-        "url": "https://snl.no/Wham!"
+        "category": "Merkedager",
+        "title": "Lucia-sangen",
+        "url": "https://snl.no/Lucia-sangen"
+      },
+      {
+        "category": "Nordland",
+        "title": "Vestfjorden",
+        "url": "https://snl.no/Vestfjorden"
       },
       {
         "category": "Tobakk",
         "title": "dekkblad – på sigar",
         "url": "https://snl.no/dekkblad_-_p%C3%A5_sigar"
-      },
-      {
-        "category": "Internasjonal pop og rock",
-        "title": "George Michael",
-        "url": "https://snl.no/George_Michael"
       },
       {
         "category": "Mandrillus",
@@ -57,29 +57,29 @@
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Internasjonale tegnekunstnere",
-        "title": "Herluf Jensenius",
-        "url": "https://snl.no/Herluf_Jensenius"
+        "category": "Haitis litteratur",
+        "title": "Jacques Stephen Alexis",
+        "url": "https://snl.no/Jacques_Stephen_Alexis"
       },
       {
-        "category": "Stavkirker",
-        "title": "Nore stavkirke",
-        "url": "https://snl.no/Nore_stavkirke"
+        "category": "Energetiske materialer og sprengningsteknikk",
+        "title": "eksplosjon",
+        "url": "https://snl.no/eksplosjon"
       },
       {
-        "category": "Litteraturtidsskrifter",
-        "title": "Syn og Segn",
-        "url": "https://snl.no/Syn_og_Segn"
+        "category": "IT-historie",
+        "title": "Studiemøtet elektronikk og data",
+        "url": "https://snl.no/Studiem%C3%B8tet_elektronikk_og_data"
       },
       {
-        "category": "Eswatinis samtidshistorie",
-        "title": "Eswatinis politiske system",
-        "url": "https://snl.no/Eswatinis_politiske_system"
+        "category": "Iraks historie",
+        "title": "Iraks samtidshistorie",
+        "url": "https://snl.no/Iraks_samtidshistorie"
       },
       {
-        "category": "Malawis samtidshistorie",
-        "title": "Malawis utenrikspolitikk",
-        "url": "https://snl.no/Malawis_utenrikspolitikk"
+        "category": "Virvelløse dyrs anatomi og fysiologi",
+        "title": "springgaffel",
+        "url": "https://snl.no/springgaffel"
       }
     ]
   }
