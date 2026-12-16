@@ -17164,5 +17164,88 @@
         "url": "https://snl.no/springgaffel"
       }
     ]
+  },
+  "2026-12-16": {
+    "Mest lest i går": [
+      {
+        "category": "Merkedager",
+        "title": "luciadagen",
+        "url": "https://snl.no/luciadagen"
+      },
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Helgener",
+        "title": "Lucia – helgen",
+        "url": "https://snl.no/Lucia_-_helgen"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Tysvær",
+        "title": "Frakkagjerd",
+        "url": "https://snl.no/Frakkagjerd"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Internasjonale organisasjoner",
+        "title": "G20",
+        "url": "https://snl.no/G20"
+      },
+      {
+        "category": "Arealplanlegging",
+        "title": "reguleringsplan",
+        "url": "https://snl.no/reguleringsplan"
+      },
+      {
+        "category": "Restauranter og kokker i Norge",
+        "title": "Heidi Bjerkan",
+        "url": "https://snl.no/Heidi_Bjerkan"
+      },
+      {
+        "category": "Bakteriesykdommer",
+        "title": "difteri",
+        "url": "https://sml.snl.no/difteri"
+      },
+      {
+        "category": "Norsk fotball",
+        "title": "norske seriemestere i fotball",
+        "url": "https://snl.no/norske_seriemestere_i_fotball"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Militant islamisme",
+        "title": "Palestinsk islamsk jihad",
+        "url": "https://snl.no/Palestinsk_islamsk_jihad"
+      },
+      {
+        "category": "Databaseteknologi",
+        "title": "transaksjon – i databaser",
+        "url": "https://snl.no/transaksjon_-_i_databaser"
+      },
+      {
+        "category": "Glomeromycetes",
+        "title": "Glomales",
+        "url": "https://snl.no/Glomales"
+      },
+      {
+        "category": "Utforsking av solsystemet",
+        "title": "Perseverance",
+        "url": "https://snl.no/Perseverance"
+      },
+      {
+        "category": "Middelalderkunstnere",
+        "title": "Duccio",
+        "url": "https://snl.no/Duccio"
+      }
+    ]
   }
 }
