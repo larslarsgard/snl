@@ -3,19 +3,9 @@
   "categories": {
     "Mest lest i går": [
       {
-        "category": "Merkedager",
-        "title": "luciadagen",
-        "url": "https://snl.no/luciadagen"
-      },
-      {
-        "category": "Første verdenskrig",
-        "title": "første verdenskrig",
-        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
-      },
-      {
-        "category": "Helgener",
-        "title": "Lucia – helgen",
-        "url": "https://snl.no/Lucia_-_helgen"
+        "category": "Internasjonale organisasjoner",
+        "title": "G20",
+        "url": "https://snl.no/G20"
       },
       {
         "category": "Folkelige skikker og tradisjoner",
@@ -23,63 +13,73 @@
         "url": "https://snl.no/jul"
       },
       {
-        "category": "Tysvær",
-        "title": "Frakkagjerd",
-        "url": "https://snl.no/Frakkagjerd"
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Sosiologisk teori",
+        "title": "Janteloven",
+        "url": "https://snl.no/Janteloven"
+      },
+      {
+        "category": "Tysklands historie fra 1933 til 1945",
+        "title": "Adolf Hitler",
+        "url": "https://snl.no/Adolf_Hitler"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Internasjonale organisasjoner",
-        "title": "G20",
-        "url": "https://snl.no/G20"
+        "category": "Temperatur og fuktighet",
+        "title": "kakelinne",
+        "url": "https://snl.no/kakelinne"
       },
       {
-        "category": "Arealplanlegging",
-        "title": "reguleringsplan",
-        "url": "https://snl.no/reguleringsplan"
+        "category": "Privatøkonomi",
+        "title": "tabelltrekk",
+        "url": "https://snl.no/tabelltrekk"
       },
       {
-        "category": "Restauranter og kokker i Norge",
-        "title": "Heidi Bjerkan",
-        "url": "https://snl.no/Heidi_Bjerkan"
+        "category": "Biografier i Englands historie",
+        "title": "Thomas Cromwell",
+        "url": "https://snl.no/Thomas_Cromwell"
       },
       {
-        "category": "Bakteriesykdommer",
-        "title": "difteri",
-        "url": "https://sml.snl.no/difteri"
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
       },
       {
-        "category": "Norsk fotball",
-        "title": "norske seriemestere i fotball",
-        "url": "https://snl.no/norske_seriemestere_i_fotball"
+        "category": "Europeiske filmer og tv-serier",
+        "title": "Tre nøtter til Askepott",
+        "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Militant islamisme",
-        "title": "Palestinsk islamsk jihad",
-        "url": "https://snl.no/Palestinsk_islamsk_jihad"
+        "category": "Pingvinfamilien",
+        "title": "adeliepingvin",
+        "url": "https://snl.no/adeliepingvin"
       },
       {
-        "category": "Databaseteknologi",
-        "title": "transaksjon – i databaser",
-        "url": "https://snl.no/transaksjon_-_i_databaser"
+        "category": "Stavkirker",
+        "title": "Øye stavkirke",
+        "url": "https://snl.no/%C3%98ye_stavkirke"
       },
       {
-        "category": "Glomeromycetes",
-        "title": "Glomales",
-        "url": "https://snl.no/Glomales"
+        "category": "Nord-Amerikanske jazzutøvere og -ensembler, 1980 til i dag",
+        "title": "Joshua Redman",
+        "url": "https://snl.no/Joshua_Redman"
       },
       {
-        "category": "Utforsking av solsystemet",
-        "title": "Perseverance",
-        "url": "https://snl.no/Perseverance"
+        "category": "Chiles litteratur",
+        "title": "María Luisa Bombal",
+        "url": "https://snl.no/Mar%C3%ADa_Luisa_Bombal"
       },
       {
-        "category": "Middelalderkunstnere",
-        "title": "Duccio",
-        "url": "https://snl.no/Duccio"
+        "category": "Internasjonale klassiske instrumentalister",
+        "title": "Wilma Neruda",
+        "url": "https://snl.no/Wilma_Neruda"
       }
     ]
   }
