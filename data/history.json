@@ -17247,5 +17247,88 @@
         "url": "https://snl.no/Wilma_Neruda"
       }
     ]
+  },
+  "2026-12-17": {
+    "Mest lest i går": [
+      {
+        "category": "Islands samtidshistorie",
+        "title": "Vigdís Finnbogadóttir",
+        "url": "https://snl.no/Vigd%C3%ADs_Finnbogad%C3%B3ttir"
+      },
+      {
+        "category": "Norsk samtidslitteratur",
+        "title": "Oliver Lovrenski",
+        "url": "https://snl.no/Oliver_Lovrenski"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      },
+      {
+        "category": "Internasjonale organisasjoner",
+        "title": "G20",
+        "url": "https://snl.no/G20"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Flyplasser i Norge",
+        "title": "Lakselv lufthavn, Banak",
+        "url": "https://snl.no/Lakselv_lufthavn,_Banak"
+      },
+      {
+        "category": "Nyere norsk litteratur",
+        "title": "Jostein Gaarder",
+        "url": "https://snl.no/Jostein_Gaarder"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Langrenn",
+        "title": "Johannes Høsflot Klæbo",
+        "url": "https://snl.no/Johannes_H%C3%B8sflot_Kl%C3%A6bo"
+      },
+      {
+        "category": "Temperatur og fuktighet",
+        "title": "kakelinne",
+        "url": "https://snl.no/kakelinne"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Storbritannia og Nord-Irlands nyere litteratur",
+        "title": "Kazuo Ishiguro",
+        "url": "https://snl.no/Kazuo_Ishiguro"
+      },
+      {
+        "category": "Langrenn",
+        "title": "Astrid Uhrenholdt Jacobsen",
+        "url": "https://snl.no/Astrid_Uhrenholdt_Jacobsen"
+      },
+      {
+        "category": "Lesothos geografi",
+        "title": "Økonomi og næringsliv i Lesotho",
+        "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Lesotho"
+      },
+      {
+        "category": "Haitis litteratur",
+        "title": "Lyonel Trouillot",
+        "url": "https://snl.no/Lyonel_Trouillot"
+      },
+      {
+        "category": "Tidligere aviser på Østlandet",
+        "title": "Eidsiva",
+        "url": "https://snl.no/Eidsiva"
+      }
+    ]
   }
 }

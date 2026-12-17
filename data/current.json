@@ -1,11 +1,16 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "categories": {
     "Mest lest i går": [
       {
-        "category": "Internasjonale organisasjoner",
-        "title": "G20",
-        "url": "https://snl.no/G20"
+        "category": "Islands samtidshistorie",
+        "title": "Vigdís Finnbogadóttir",
+        "url": "https://snl.no/Vigd%C3%ADs_Finnbogad%C3%B3ttir"
+      },
+      {
+        "category": "Norsk samtidslitteratur",
+        "title": "Oliver Lovrenski",
+        "url": "https://snl.no/Oliver_Lovrenski"
       },
       {
         "category": "Folkelige skikker og tradisjoner",
@@ -18,31 +23,21 @@
         "url": "https://snl.no/f%C3%B8rste_verdenskrig"
       },
       {
-        "category": "Sosiologisk teori",
-        "title": "Janteloven",
-        "url": "https://snl.no/Janteloven"
-      },
-      {
-        "category": "Tysklands historie fra 1933 til 1945",
-        "title": "Adolf Hitler",
-        "url": "https://snl.no/Adolf_Hitler"
+        "category": "Internasjonale organisasjoner",
+        "title": "G20",
+        "url": "https://snl.no/G20"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Temperatur og fuktighet",
-        "title": "kakelinne",
-        "url": "https://snl.no/kakelinne"
+        "category": "Flyplasser i Norge",
+        "title": "Lakselv lufthavn, Banak",
+        "url": "https://snl.no/Lakselv_lufthavn,_Banak"
       },
       {
-        "category": "Privatøkonomi",
-        "title": "tabelltrekk",
-        "url": "https://snl.no/tabelltrekk"
-      },
-      {
-        "category": "Biografier i Englands historie",
-        "title": "Thomas Cromwell",
-        "url": "https://snl.no/Thomas_Cromwell"
+        "category": "Nyere norsk litteratur",
+        "title": "Jostein Gaarder",
+        "url": "https://snl.no/Jostein_Gaarder"
       },
       {
         "category": "Pornografi",
@@ -50,36 +45,41 @@
         "url": "https://snl.no/Pornhub"
       },
       {
-        "category": "Europeiske filmer og tv-serier",
-        "title": "Tre nøtter til Askepott",
-        "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott"
+        "category": "Langrenn",
+        "title": "Johannes Høsflot Klæbo",
+        "url": "https://snl.no/Johannes_H%C3%B8sflot_Kl%C3%A6bo"
+      },
+      {
+        "category": "Temperatur og fuktighet",
+        "title": "kakelinne",
+        "url": "https://snl.no/kakelinne"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Pingvinfamilien",
-        "title": "adeliepingvin",
-        "url": "https://snl.no/adeliepingvin"
+        "category": "Storbritannia og Nord-Irlands nyere litteratur",
+        "title": "Kazuo Ishiguro",
+        "url": "https://snl.no/Kazuo_Ishiguro"
       },
       {
-        "category": "Stavkirker",
-        "title": "Øye stavkirke",
-        "url": "https://snl.no/%C3%98ye_stavkirke"
+        "category": "Langrenn",
+        "title": "Astrid Uhrenholdt Jacobsen",
+        "url": "https://snl.no/Astrid_Uhrenholdt_Jacobsen"
       },
       {
-        "category": "Nord-Amerikanske jazzutøvere og -ensembler, 1980 til i dag",
-        "title": "Joshua Redman",
-        "url": "https://snl.no/Joshua_Redman"
+        "category": "Lesothos geografi",
+        "title": "Økonomi og næringsliv i Lesotho",
+        "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Lesotho"
       },
       {
-        "category": "Chiles litteratur",
-        "title": "María Luisa Bombal",
-        "url": "https://snl.no/Mar%C3%ADa_Luisa_Bombal"
+        "category": "Haitis litteratur",
+        "title": "Lyonel Trouillot",
+        "url": "https://snl.no/Lyonel_Trouillot"
       },
       {
-        "category": "Internasjonale klassiske instrumentalister",
-        "title": "Wilma Neruda",
-        "url": "https://snl.no/Wilma_Neruda"
+        "category": "Tidligere aviser på Østlandet",
+        "title": "Eidsiva",
+        "url": "https://snl.no/Eidsiva"
       }
     ]
   }
