@@ -17330,5 +17330,88 @@
         "url": "https://snl.no/Eidsiva"
       }
     ]
+  },
+  "2026-12-18": {
+    "Mest lest i går": [
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Fett",
+        "title": "triglyserider",
+        "url": "https://sml.snl.no/triglyserider"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      },
+      {
+        "category": "Norsk samtidslitteratur",
+        "title": "Oliver Lovrenski",
+        "url": "https://snl.no/Oliver_Lovrenski"
+      },
+      {
+        "category": "Første verdenskrig",
+        "title": "første verdenskrig",
+        "url": "https://snl.no/f%C3%B8rste_verdenskrig"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Makroøkonomi",
+        "title": "stagflasjon",
+        "url": "https://snl.no/stagflasjon"
+      },
+      {
+        "category": "Kunstløp",
+        "title": "Sonja Henie",
+        "url": "https://snl.no/Sonja_Henie"
+      },
+      {
+        "category": "Islands samtidshistorie",
+        "title": "Vigdís Finnbogadóttir",
+        "url": "https://snl.no/Vigd%C3%ADs_Finnbogad%C3%B3ttir"
+      },
+      {
+        "category": "Tidsregning",
+        "title": "vintersolverv",
+        "url": "https://snl.no/vintersolverv"
+      },
+      {
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Internasjonale klassiske komponister og verker 1900–1950",
+        "title": "Eugen d'Albert",
+        "url": "https://snl.no/Eugen_d'Albert"
+      },
+      {
+        "category": "Stavkirker",
+        "title": "Høyjord stavkirke",
+        "url": "https://snl.no/H%C3%B8yjord_stavkirke"
+      },
+      {
+        "category": "Skulptur og mosaikk i renessansen og barokken",
+        "title": "Bernardo Rossellino",
+        "url": "https://snl.no/Bernardo_Rossellino"
+      },
+      {
+        "category": "Filmsjangre",
+        "title": "western",
+        "url": "https://snl.no/western"
+      },
+      {
+        "category": "Internasjonal samtidsmusikk",
+        "title": "Helmut Lachenmann",
+        "url": "https://snl.no/Helmut_Lachenmann"
+      }
+    ]
   }
 }
