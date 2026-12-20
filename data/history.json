@@ -17496,5 +17496,88 @@
         "url": "https://snl.no/John_M._Andrews"
       }
     ]
+  },
+  "2026-12-20": {
+    "Mest lest i går": [
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Avisredaktører",
+        "title": "Trygve Hegnar",
+        "url": "https://snl.no/Trygve_Hegnar"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Tidsregning",
+        "title": "vintersolverv",
+        "url": "https://snl.no/vintersolverv"
+      },
+      {
+        "category": "Norsk samtidskunst",
+        "title": "Odd Nerdrum",
+        "url": "https://snl.no/Odd_Nerdrum"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Storbritannia og Nord-Irlands litteratur på 1500-tallet",
+        "title": "Thomas Nashe",
+        "url": "https://snl.no/Thomas_Nashe"
+      },
+      {
+        "category": "Norske country- og bluegrassartister",
+        "title": "Bjøro Håland",
+        "url": "https://snl.no/Bj%C3%B8ro_H%C3%A5land"
+      },
+      {
+        "category": "Kristne trossamfunn",
+        "title": "kalvinisme",
+        "url": "https://snl.no/kalvinisme"
+      },
+      {
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
+      },
+      {
+        "category": "Russiske føderasjonssubjekter",
+        "title": "Kaliningrad – fylke",
+        "url": "https://snl.no/Kaliningrad_-_fylke"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Bergverkshistorie",
+        "title": "Johann Heinrich von Schört",
+        "url": "https://snl.no/Johann_Heinrich_von_Sch%C3%B6rt"
+      },
+      {
+        "category": "Litterær sakprosa",
+        "title": "reiselitteratur",
+        "url": "https://snl.no/reiselitteratur"
+      },
+      {
+        "category": "Samisk samtidshistorie",
+        "title": "Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017"
+      },
+      {
+        "category": "Tysklands litteratur på 1700-tallet",
+        "title": "Luise Adelgunde Victorie Gottsched",
+        "url": "https://snl.no/Luise_Adelgunde_Victorie_Gottsched"
+      },
+      {
+        "category": "Historiske religioner",
+        "title": "jomfrugudinner",
+        "url": "https://snl.no/jomfrugudinner"
+      }
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "categories": {
     "Mest lest i går": [
       {
@@ -8,10 +8,27 @@
         "url": "https://snl.no/Pornhub"
       },
       {
-        "category": "Termer og begreper i idrett",
-        "title": "ekstraomganger",
-        "url": "https://snl.no/ekstraomganger"
+        "category": "Avisredaktører",
+        "title": "Trygve Hegnar",
+        "url": "https://snl.no/Trygve_Hegnar"
       },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Tidsregning",
+        "title": "vintersolverv",
+        "url": "https://snl.no/vintersolverv"
+      },
+      {
+        "category": "Norsk samtidskunst",
+        "title": "Odd Nerdrum",
+        "url": "https://snl.no/Odd_Nerdrum"
+      }
+    ],
+    "Uvanlig mye lest": [
       {
         "category": "Storbritannia og Nord-Irlands litteratur på 1500-tallet",
         "title": "Thomas Nashe",
@@ -23,63 +40,46 @@
         "url": "https://snl.no/Bj%C3%B8ro_H%C3%A5land"
       },
       {
-        "category": "Folkelige skikker og tradisjoner",
-        "title": "jul",
-        "url": "https://snl.no/jul"
-      }
-    ],
-    "Uvanlig mye lest": [
-      {
-        "category": "Norske politikere",
-        "title": "Bjørn Arild Gram",
-        "url": "https://snl.no/Bj%C3%B8rn_Arild_Gram"
+        "category": "Kristne trossamfunn",
+        "title": "kalvinisme",
+        "url": "https://snl.no/kalvinisme"
       },
       {
-        "category": "Norske politikere",
-        "title": "Emilie Enger Mehl",
-        "url": "https://snl.no/Emilie_Enger_Mehl"
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
       },
       {
-        "category": "Håndball",
-        "title": "Europamestere i håndball",
-        "url": "https://snl.no/Europamestere_i_h%C3%A5ndball"
-      },
-      {
-        "category": "Bergverksselskaper",
-        "title": "Sydvaranger – gruveselskap",
-        "url": "https://snl.no/Sydvaranger_-_gruveselskap"
-      },
-      {
-        "category": "Underholdningsartister",
-        "title": "Leif Juster",
-        "url": "https://snl.no/Leif_Juster"
+        "category": "Russiske føderasjonssubjekter",
+        "title": "Kaliningrad – fylke",
+        "url": "https://snl.no/Kaliningrad_-_fylke"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Norske språkforskere og språkfolk",
-        "title": "Sophus Bugge",
-        "url": "https://snl.no/Sophus_Bugge"
+        "category": "Bergverkshistorie",
+        "title": "Johann Heinrich von Schört",
+        "url": "https://snl.no/Johann_Heinrich_von_Sch%C3%B6rt"
       },
       {
-        "category": "Tysklands litteratur 1950–2000",
-        "title": "Günter Eich",
-        "url": "https://snl.no/G%C3%BCnter_Eich"
+        "category": "Litterær sakprosa",
+        "title": "reiselitteratur",
+        "url": "https://snl.no/reiselitteratur"
       },
       {
-        "category": "Storbritannia og Nord-Irlands litteratur på 1800-tallet",
-        "title": "Felicia Hemans",
-        "url": "https://snl.no/Felicia_Hemans"
+        "category": "Samisk samtidshistorie",
+        "title": "Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017"
       },
       {
-        "category": "Ølbrygging",
-        "title": "ølbrygging",
-        "url": "https://snl.no/%C3%B8lbrygging"
+        "category": "Tysklands litteratur på 1700-tallet",
+        "title": "Luise Adelgunde Victorie Gottsched",
+        "url": "https://snl.no/Luise_Adelgunde_Victorie_Gottsched"
       },
       {
-        "category": "Nord-Irlands historie",
-        "title": "John M. Andrews",
-        "url": "https://snl.no/John_M._Andrews"
+        "category": "Historiske religioner",
+        "title": "jomfrugudinner",
+        "url": "https://snl.no/jomfrugudinner"
       }
     ]
   }
