@@ -17579,5 +17579,88 @@
         "url": "https://snl.no/jomfrugudinner"
       }
     ]
+  },
+  "2026-12-21": {
+    "Mest lest i går": [
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Tidsregning",
+        "title": "vintersolverv",
+        "url": "https://snl.no/vintersolverv"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Islands samtidshistorie",
+        "title": "Vigdís Finnbogadóttir",
+        "url": "https://snl.no/Vigd%C3%ADs_Finnbogad%C3%B3ttir"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Merkedager",
+        "title": "svartsøndag",
+        "url": "https://snl.no/svarts%C3%B8ndag"
+      },
+      {
+        "category": "Norsk pop og rock",
+        "title": "Ida Maria",
+        "url": "https://snl.no/Ida_Maria"
+      },
+      {
+        "category": "Storbritannia og Nord-Irlands litteratur på 1500-tallet",
+        "title": "Thomas Nashe",
+        "url": "https://snl.no/Thomas_Nashe"
+      },
+      {
+        "category": "Termer og begreper i idrett",
+        "title": "ekstraomganger",
+        "url": "https://snl.no/ekstraomganger"
+      },
+      {
+        "category": "Videreføring av Norsk kunstnerleksikon, nye biografier",
+        "title": "Johan Christian Dahl",
+        "url": "https://snl.no/Johan_Christian_Dahl"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Storbritannia og Nord-Irlands litteratur på 1700-tallet",
+        "title": "James Boswell",
+        "url": "https://snl.no/James_Boswell"
+      },
+      {
+        "category": "Tsjekkias og Tsjekkoslovakias litteratur",
+        "title": "Otokar Březina",
+        "url": "https://snl.no/Otokar_B%C5%99ezina"
+      },
+      {
+        "category": "Skulptur og mosaikk i renessansen og barokken",
+        "title": "Bartolomeo Buon",
+        "url": "https://snl.no/Bartolomeo_Buon"
+      },
+      {
+        "category": "Libanons samtidshistorie",
+        "title": "Hassan Nasrallah",
+        "url": "https://snl.no/Hassan_Nasrallah"
+      },
+      {
+        "category": "Skiskyting",
+        "title": "Marte Olsbu Røiseland",
+        "url": "https://snl.no/Marte_Olsbu_R%C3%B8iseland"
+      }
+    ]
   }
 }

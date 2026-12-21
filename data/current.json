@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "categories": {
     "Mest lest i går": [
       {
@@ -8,9 +8,9 @@
         "url": "https://snl.no/Pornhub"
       },
       {
-        "category": "Avisredaktører",
-        "title": "Trygve Hegnar",
-        "url": "https://snl.no/Trygve_Hegnar"
+        "category": "Tidsregning",
+        "title": "vintersolverv",
+        "url": "https://snl.no/vintersolverv"
       },
       {
         "category": "Norges historie fra 1940 til 1945",
@@ -18,68 +18,68 @@
         "url": "https://snl.no/Henry_Rinnan"
       },
       {
-        "category": "Tidsregning",
-        "title": "vintersolverv",
-        "url": "https://snl.no/vintersolverv"
+        "category": "Islands samtidshistorie",
+        "title": "Vigdís Finnbogadóttir",
+        "url": "https://snl.no/Vigd%C3%ADs_Finnbogad%C3%B3ttir"
       },
       {
-        "category": "Norsk samtidskunst",
-        "title": "Odd Nerdrum",
-        "url": "https://snl.no/Odd_Nerdrum"
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
       }
     ],
     "Uvanlig mye lest": [
+      {
+        "category": "Merkedager",
+        "title": "svartsøndag",
+        "url": "https://snl.no/svarts%C3%B8ndag"
+      },
+      {
+        "category": "Norsk pop og rock",
+        "title": "Ida Maria",
+        "url": "https://snl.no/Ida_Maria"
+      },
       {
         "category": "Storbritannia og Nord-Irlands litteratur på 1500-tallet",
         "title": "Thomas Nashe",
         "url": "https://snl.no/Thomas_Nashe"
       },
       {
-        "category": "Norske country- og bluegrassartister",
-        "title": "Bjøro Håland",
-        "url": "https://snl.no/Bj%C3%B8ro_H%C3%A5land"
+        "category": "Termer og begreper i idrett",
+        "title": "ekstraomganger",
+        "url": "https://snl.no/ekstraomganger"
       },
       {
-        "category": "Kristne trossamfunn",
-        "title": "kalvinisme",
-        "url": "https://snl.no/kalvinisme"
-      },
-      {
-        "category": "Norsk kjøkken",
-        "title": "sju slag",
-        "url": "https://snl.no/sju_slag"
-      },
-      {
-        "category": "Russiske føderasjonssubjekter",
-        "title": "Kaliningrad – fylke",
-        "url": "https://snl.no/Kaliningrad_-_fylke"
+        "category": "Videreføring av Norsk kunstnerleksikon, nye biografier",
+        "title": "Johan Christian Dahl",
+        "url": "https://snl.no/Johan_Christian_Dahl"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Bergverkshistorie",
-        "title": "Johann Heinrich von Schört",
-        "url": "https://snl.no/Johann_Heinrich_von_Sch%C3%B6rt"
+        "category": "Storbritannia og Nord-Irlands litteratur på 1700-tallet",
+        "title": "James Boswell",
+        "url": "https://snl.no/James_Boswell"
       },
       {
-        "category": "Litterær sakprosa",
-        "title": "reiselitteratur",
-        "url": "https://snl.no/reiselitteratur"
+        "category": "Tsjekkias og Tsjekkoslovakias litteratur",
+        "title": "Otokar Březina",
+        "url": "https://snl.no/Otokar_B%C5%99ezina"
       },
       {
-        "category": "Samisk samtidshistorie",
-        "title": "Sametingsvalget 2017",
-        "url": "https://snl.no/Sametingsvalget_2017"
+        "category": "Skulptur og mosaikk i renessansen og barokken",
+        "title": "Bartolomeo Buon",
+        "url": "https://snl.no/Bartolomeo_Buon"
       },
       {
-        "category": "Tysklands litteratur på 1700-tallet",
-        "title": "Luise Adelgunde Victorie Gottsched",
-        "url": "https://snl.no/Luise_Adelgunde_Victorie_Gottsched"
+        "category": "Libanons samtidshistorie",
+        "title": "Hassan Nasrallah",
+        "url": "https://snl.no/Hassan_Nasrallah"
       },
       {
-        "category": "Historiske religioner",
-        "title": "jomfrugudinner",
-        "url": "https://snl.no/jomfrugudinner"
+        "category": "Skiskyting",
+        "title": "Marte Olsbu Røiseland",
+        "url": "https://snl.no/Marte_Olsbu_R%C3%B8iseland"
       }
     ]
   }
