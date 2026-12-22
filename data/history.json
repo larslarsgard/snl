@@ -17662,5 +17662,88 @@
         "url": "https://snl.no/Marte_Olsbu_R%C3%B8iseland"
       }
     ]
+  },
+  "2026-12-22": {
+    "Mest lest i går": [
+      {
+        "category": "Tidsregning",
+        "title": "vintersolverv",
+        "url": "https://snl.no/vintersolverv"
+      },
+      {
+        "category": "Finkefamilien",
+        "title": "kjernebiter",
+        "url": "https://snl.no/kjernebiter"
+      },
+      {
+        "category": "Samiske eventyr og folketro",
+        "title": "stallo",
+        "url": "https://snl.no/stallo"
+      },
+      {
+        "category": "Astronomi",
+        "title": "vintersolverv",
+        "url": "https://lille.snl.no/vintersolverv"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Norske politikere",
+        "title": "Rune Støstad",
+        "url": "https://snl.no/Rune_St%C3%B8stad"
+      },
+      {
+        "category": "Embets- og tjenestepersoner",
+        "title": "Heidi Heggenes",
+        "url": "https://snl.no/Heidi_Heggenes"
+      },
+      {
+        "category": "Biografier i Den norske kirke",
+        "title": "Ole Tobias Olsen",
+        "url": "https://snl.no/Ole_Tobias_Olsen"
+      },
+      {
+        "category": "Norske politikere",
+        "title": "Nils Kristen Sandtrøen",
+        "url": "https://snl.no/Nils_Kristen_Sandtr%C3%B8en"
+      },
+      {
+        "category": "Merkedager",
+        "title": "tomasmesse",
+        "url": "https://snl.no/tomasmesse"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Norsk jernverksindustri",
+        "title": "jernverk",
+        "url": "https://snl.no/jernverk"
+      },
+      {
+        "category": "Biografier i luftfart",
+        "title": "Samuel Pierpont Langley",
+        "url": "https://snl.no/Samuel_Pierpont_Langley"
+      },
+      {
+        "category": "Polare ekspedisjoner og oppdagere",
+        "title": "John Ross – polarforsker",
+        "url": "https://snl.no/John_Ross_-_polarforsker"
+      },
+      {
+        "category": "Angolas historie",
+        "title": "Jonas Savimbi",
+        "url": "https://snl.no/Jonas_Savimbi"
+      },
+      {
+        "category": "Militant islamisme",
+        "title": "Palestinsk islamsk jihad",
+        "url": "https://snl.no/Palestinsk_islamsk_jihad"
+      }
+    ]
   }
 }

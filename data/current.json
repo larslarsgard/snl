@@ -1,85 +1,85 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "categories": {
     "Mest lest i går": [
-      {
-        "category": "Pornografi",
-        "title": "Pornhub",
-        "url": "https://snl.no/Pornhub"
-      },
       {
         "category": "Tidsregning",
         "title": "vintersolverv",
         "url": "https://snl.no/vintersolverv"
       },
       {
-        "category": "Norges historie fra 1940 til 1945",
-        "title": "Henry Rinnan",
-        "url": "https://snl.no/Henry_Rinnan"
+        "category": "Finkefamilien",
+        "title": "kjernebiter",
+        "url": "https://snl.no/kjernebiter"
       },
       {
-        "category": "Islands samtidshistorie",
-        "title": "Vigdís Finnbogadóttir",
-        "url": "https://snl.no/Vigd%C3%ADs_Finnbogad%C3%B3ttir"
+        "category": "Samiske eventyr og folketro",
+        "title": "stallo",
+        "url": "https://snl.no/stallo"
       },
       {
-        "category": "Folkelige skikker og tradisjoner",
-        "title": "jul",
-        "url": "https://snl.no/jul"
+        "category": "Astronomi",
+        "title": "vintersolverv",
+        "url": "https://lille.snl.no/vintersolverv"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
       }
     ],
     "Uvanlig mye lest": [
       {
+        "category": "Norske politikere",
+        "title": "Rune Støstad",
+        "url": "https://snl.no/Rune_St%C3%B8stad"
+      },
+      {
+        "category": "Embets- og tjenestepersoner",
+        "title": "Heidi Heggenes",
+        "url": "https://snl.no/Heidi_Heggenes"
+      },
+      {
+        "category": "Biografier i Den norske kirke",
+        "title": "Ole Tobias Olsen",
+        "url": "https://snl.no/Ole_Tobias_Olsen"
+      },
+      {
+        "category": "Norske politikere",
+        "title": "Nils Kristen Sandtrøen",
+        "url": "https://snl.no/Nils_Kristen_Sandtr%C3%B8en"
+      },
+      {
         "category": "Merkedager",
-        "title": "svartsøndag",
-        "url": "https://snl.no/svarts%C3%B8ndag"
-      },
-      {
-        "category": "Norsk pop og rock",
-        "title": "Ida Maria",
-        "url": "https://snl.no/Ida_Maria"
-      },
-      {
-        "category": "Storbritannia og Nord-Irlands litteratur på 1500-tallet",
-        "title": "Thomas Nashe",
-        "url": "https://snl.no/Thomas_Nashe"
-      },
-      {
-        "category": "Termer og begreper i idrett",
-        "title": "ekstraomganger",
-        "url": "https://snl.no/ekstraomganger"
-      },
-      {
-        "category": "Videreføring av Norsk kunstnerleksikon, nye biografier",
-        "title": "Johan Christian Dahl",
-        "url": "https://snl.no/Johan_Christian_Dahl"
+        "title": "tomasmesse",
+        "url": "https://snl.no/tomasmesse"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Storbritannia og Nord-Irlands litteratur på 1700-tallet",
-        "title": "James Boswell",
-        "url": "https://snl.no/James_Boswell"
+        "category": "Norsk jernverksindustri",
+        "title": "jernverk",
+        "url": "https://snl.no/jernverk"
       },
       {
-        "category": "Tsjekkias og Tsjekkoslovakias litteratur",
-        "title": "Otokar Březina",
-        "url": "https://snl.no/Otokar_B%C5%99ezina"
+        "category": "Biografier i luftfart",
+        "title": "Samuel Pierpont Langley",
+        "url": "https://snl.no/Samuel_Pierpont_Langley"
       },
       {
-        "category": "Skulptur og mosaikk i renessansen og barokken",
-        "title": "Bartolomeo Buon",
-        "url": "https://snl.no/Bartolomeo_Buon"
+        "category": "Polare ekspedisjoner og oppdagere",
+        "title": "John Ross – polarforsker",
+        "url": "https://snl.no/John_Ross_-_polarforsker"
       },
       {
-        "category": "Libanons samtidshistorie",
-        "title": "Hassan Nasrallah",
-        "url": "https://snl.no/Hassan_Nasrallah"
+        "category": "Angolas historie",
+        "title": "Jonas Savimbi",
+        "url": "https://snl.no/Jonas_Savimbi"
       },
       {
-        "category": "Skiskyting",
-        "title": "Marte Olsbu Røiseland",
-        "url": "https://snl.no/Marte_Olsbu_R%C3%B8iseland"
+        "category": "Militant islamisme",
+        "title": "Palestinsk islamsk jihad",
+        "url": "https://snl.no/Palestinsk_islamsk_jihad"
       }
     ]
   }
