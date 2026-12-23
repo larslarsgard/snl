@@ -17745,5 +17745,88 @@
         "url": "https://snl.no/Palestinsk_islamsk_jihad"
       }
     ]
+  },
+  "2026-12-23": {
+    "Mest lest i går": [
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Tidsregning",
+        "title": "vintersolverv",
+        "url": "https://snl.no/vintersolverv"
+      },
+      {
+        "category": "Missiler",
+        "title": "ballistisk missil",
+        "url": "https://snl.no/ballistisk_missil"
+      },
+      {
+        "category": "Samiske eventyr og folketro",
+        "title": "stallo",
+        "url": "https://snl.no/stallo"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Insektmuggsopper",
+        "title": "Entomophthora",
+        "url": "https://snl.no/Entomophthora"
+      },
+      {
+        "category": "Mediepersoner",
+        "title": "Kari Slaatsveen",
+        "url": "https://snl.no/Kari_Slaatsveen"
+      },
+      {
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
+      },
+      {
+        "category": "Europeiske filmer og tv-serier",
+        "title": "Tre nøtter til Askepott",
+        "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott"
+      },
+      {
+        "category": "Folketro",
+        "title": "julenissen",
+        "url": "https://snl.no/julenissen"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Georgias samtidshistorie",
+        "title": "Nino Burdzjanadze",
+        "url": "https://snl.no/Nino_Burdzjanadze"
+      },
+      {
+        "category": "Den store nordiske krigen",
+        "title": "Nils Ehrenskiöld",
+        "url": "https://snl.no/Nils_Ehrenski%C3%B6ld"
+      },
+      {
+        "category": "1600-tallets filosofi",
+        "title": "Meditasjoner over filosofiens grunnlag",
+        "url": "https://snl.no/Meditasjoner_over_filosofiens_grunnlag"
+      },
+      {
+        "category": "Guttenavn",
+        "title": "Antoni – mannsnamn",
+        "url": "https://snl.no/Antoni_-_mannsnamn"
+      },
+      {
+        "category": "Forsvarets historie",
+        "title": "Norges forsvar etter 1991",
+        "url": "https://snl.no/Norges_forsvar_etter_1991"
+      }
+    ]
   }
 }

@@ -1,16 +1,21 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "categories": {
     "Mest lest i går": [
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
       {
         "category": "Tidsregning",
         "title": "vintersolverv",
         "url": "https://snl.no/vintersolverv"
       },
       {
-        "category": "Finkefamilien",
-        "title": "kjernebiter",
-        "url": "https://snl.no/kjernebiter"
+        "category": "Missiler",
+        "title": "ballistisk missil",
+        "url": "https://snl.no/ballistisk_missil"
       },
       {
         "category": "Samiske eventyr og folketro",
@@ -18,68 +23,63 @@
         "url": "https://snl.no/stallo"
       },
       {
-        "category": "Astronomi",
-        "title": "vintersolverv",
-        "url": "https://lille.snl.no/vintersolverv"
-      },
-      {
-        "category": "Pornografi",
-        "title": "Pornhub",
-        "url": "https://snl.no/Pornhub"
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Norske politikere",
-        "title": "Rune Støstad",
-        "url": "https://snl.no/Rune_St%C3%B8stad"
+        "category": "Insektmuggsopper",
+        "title": "Entomophthora",
+        "url": "https://snl.no/Entomophthora"
       },
       {
-        "category": "Embets- og tjenestepersoner",
-        "title": "Heidi Heggenes",
-        "url": "https://snl.no/Heidi_Heggenes"
+        "category": "Mediepersoner",
+        "title": "Kari Slaatsveen",
+        "url": "https://snl.no/Kari_Slaatsveen"
       },
       {
-        "category": "Biografier i Den norske kirke",
-        "title": "Ole Tobias Olsen",
-        "url": "https://snl.no/Ole_Tobias_Olsen"
+        "category": "Norsk kjøkken",
+        "title": "sju slag",
+        "url": "https://snl.no/sju_slag"
       },
       {
-        "category": "Norske politikere",
-        "title": "Nils Kristen Sandtrøen",
-        "url": "https://snl.no/Nils_Kristen_Sandtr%C3%B8en"
+        "category": "Europeiske filmer og tv-serier",
+        "title": "Tre nøtter til Askepott",
+        "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott"
       },
       {
-        "category": "Merkedager",
-        "title": "tomasmesse",
-        "url": "https://snl.no/tomasmesse"
+        "category": "Folketro",
+        "title": "julenissen",
+        "url": "https://snl.no/julenissen"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Norsk jernverksindustri",
-        "title": "jernverk",
-        "url": "https://snl.no/jernverk"
+        "category": "Georgias samtidshistorie",
+        "title": "Nino Burdzjanadze",
+        "url": "https://snl.no/Nino_Burdzjanadze"
       },
       {
-        "category": "Biografier i luftfart",
-        "title": "Samuel Pierpont Langley",
-        "url": "https://snl.no/Samuel_Pierpont_Langley"
+        "category": "Den store nordiske krigen",
+        "title": "Nils Ehrenskiöld",
+        "url": "https://snl.no/Nils_Ehrenski%C3%B6ld"
       },
       {
-        "category": "Polare ekspedisjoner og oppdagere",
-        "title": "John Ross – polarforsker",
-        "url": "https://snl.no/John_Ross_-_polarforsker"
+        "category": "1600-tallets filosofi",
+        "title": "Meditasjoner over filosofiens grunnlag",
+        "url": "https://snl.no/Meditasjoner_over_filosofiens_grunnlag"
       },
       {
-        "category": "Angolas historie",
-        "title": "Jonas Savimbi",
-        "url": "https://snl.no/Jonas_Savimbi"
+        "category": "Guttenavn",
+        "title": "Antoni – mannsnamn",
+        "url": "https://snl.no/Antoni_-_mannsnamn"
       },
       {
-        "category": "Militant islamisme",
-        "title": "Palestinsk islamsk jihad",
-        "url": "https://snl.no/Palestinsk_islamsk_jihad"
+        "category": "Forsvarets historie",
+        "title": "Norges forsvar etter 1991",
+        "url": "https://snl.no/Norges_forsvar_etter_1991"
       }
     ]
   }
