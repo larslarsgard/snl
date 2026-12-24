@@ -17828,5 +17828,88 @@
         "url": "https://snl.no/Norges_forsvar_etter_1991"
       }
     ]
+  },
+  "2026-12-24": {
+    "Mest lest i går": [
+      {
+        "category": "Film og TV",
+        "title": "Grevinnen og hovmesteren",
+        "url": "https://snl.no/Grevinnen_og_hovmesteren"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Kanariøyene",
+        "title": "Fuerteventura",
+        "url": "https://snl.no/Fuerteventura"
+      },
+      {
+        "category": "Norsk pop og rock",
+        "title": "Donkeyboy",
+        "url": "https://snl.no/Donkeyboy"
+      },
+      {
+        "category": "Kulturpolitikk og -administrasjon",
+        "title": "æreslønn",
+        "url": "https://snl.no/%C3%A6resl%C3%B8nn"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Fast eiendoms rettsforhold",
+        "title": "gjenboer",
+        "url": "https://snl.no/gjenboer"
+      },
+      {
+        "category": "Norsk samtidsmusikk",
+        "title": "Wolfgang Plagge",
+        "url": "https://snl.no/Wolfgang_Plagge"
+      },
+      {
+        "category": "Norsk pop og rock",
+        "title": "Ane Brun",
+        "url": "https://snl.no/Ane_Brun"
+      },
+      {
+        "category": "Merkedager",
+        "title": "lille julaften",
+        "url": "https://snl.no/lille_julaften"
+      },
+      {
+        "category": "Embets- og tjenestepersoner",
+        "title": "Heidi Heggenes",
+        "url": "https://snl.no/Heidi_Heggenes"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Sveits’ franskspråklige litteratur",
+        "title": "Jacques Chessex",
+        "url": "https://snl.no/Jacques_Chessex"
+      },
+      {
+        "category": "Diprotodontia",
+        "title": "fjærhalepungdyr",
+        "url": "https://snl.no/fj%C3%A6rhalepungdyr"
+      },
+      {
+        "category": "Det gamle Egypt",
+        "title": "Shabakosteinen",
+        "url": "https://snl.no/Shabakosteinen"
+      },
+      {
+        "category": "Rettskrivingsreformer i norsk",
+        "title": "Rettskrivingsreforma av 1959",
+        "url": "https://snl.no/Rettskrivingsreforma_av_1959"
+      },
+      {
+        "category": "Samfunnsgeografiske prosesser",
+        "title": "energifattigdom",
+        "url": "https://snl.no/energifattigdom"
+      }
+    ]
   }
 }
