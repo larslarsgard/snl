@@ -1,11 +1,16 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "categories": {
     "Mest lest i går": [
       {
-        "category": "Film og TV",
-        "title": "Grevinnen og hovmesteren",
-        "url": "https://snl.no/Grevinnen_og_hovmesteren"
+        "category": "Europeiske filmer og tv-serier",
+        "title": "Tre nøtter til Askepott",
+        "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott"
+      },
+      {
+        "category": "Norsk barne- og ungdomslitteratur før 2000",
+        "title": "Reisen til julestjernen",
+        "url": "https://snl.no/Reisen_til_julestjernen"
       },
       {
         "category": "Pornografi",
@@ -13,73 +18,68 @@
         "url": "https://snl.no/Pornhub"
       },
       {
-        "category": "Kanariøyene",
-        "title": "Fuerteventura",
-        "url": "https://snl.no/Fuerteventura"
+        "category": "Norske fotballspillere",
+        "title": "Erik Solér",
+        "url": "https://snl.no/Erik_Sol%C3%A9r"
       },
       {
-        "category": "Norsk pop og rock",
-        "title": "Donkeyboy",
-        "url": "https://snl.no/Donkeyboy"
-      },
-      {
-        "category": "Kulturpolitikk og -administrasjon",
-        "title": "æreslønn",
-        "url": "https://snl.no/%C3%A6resl%C3%B8nn"
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Fast eiendoms rettsforhold",
-        "title": "gjenboer",
-        "url": "https://snl.no/gjenboer"
+        "category": "Europeiske filmskuespillere",
+        "title": "Libuše Šafránková",
+        "url": "https://snl.no/Libu%C5%A1e_%C5%A0afr%C3%A1nkov%C3%A1"
       },
       {
-        "category": "Norsk samtidsmusikk",
-        "title": "Wolfgang Plagge",
-        "url": "https://snl.no/Wolfgang_Plagge"
+        "category": "Kor og vokalensembler",
+        "title": "Sølvguttene",
+        "url": "https://snl.no/S%C3%B8lvguttene"
       },
       {
-        "category": "Norsk pop og rock",
-        "title": "Ane Brun",
-        "url": "https://snl.no/Ane_Brun"
+        "category": "Norske skuespillere",
+        "title": "Knut Risan",
+        "url": "https://snl.no/Knut_Risan"
       },
       {
-        "category": "Merkedager",
-        "title": "lille julaften",
-        "url": "https://snl.no/lille_julaften"
+        "category": "Frankrike på 1900-tallet",
+        "title": "Oradour-sur-Glane",
+        "url": "https://snl.no/Oradour-sur-Glane"
       },
       {
-        "category": "Embets- og tjenestepersoner",
-        "title": "Heidi Heggenes",
-        "url": "https://snl.no/Heidi_Heggenes"
+        "category": "Verk i norsk litteratur",
+        "title": "Bør Børson",
+        "url": "https://snl.no/B%C3%B8r_B%C3%B8rson"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Sveits’ franskspråklige litteratur",
-        "title": "Jacques Chessex",
-        "url": "https://snl.no/Jacques_Chessex"
+        "category": "Internasjonal samtidsmusikk",
+        "title": "Hans Abrahamsen",
+        "url": "https://snl.no/Hans_Abrahamsen"
       },
       {
-        "category": "Diprotodontia",
-        "title": "fjærhalepungdyr",
-        "url": "https://snl.no/fj%C3%A6rhalepungdyr"
+        "category": "Internasjonalt miljøsamarbeid",
+        "title": "Det internasjonale naturpanelet – IPBES",
+        "url": "https://snl.no/Det_internasjonale_naturpanelet_-_IPBES"
       },
       {
-        "category": "Det gamle Egypt",
-        "title": "Shabakosteinen",
-        "url": "https://snl.no/Shabakosteinen"
+        "category": "Leksikonfag",
+        "title": "Aschehougs konversasjonsleksikon",
+        "url": "https://snl.no/Aschehougs_konversasjonsleksikon"
       },
       {
-        "category": "Rettskrivingsreformer i norsk",
-        "title": "Rettskrivingsreforma av 1959",
-        "url": "https://snl.no/Rettskrivingsreforma_av_1959"
+        "category": "Japans litteratur",
+        "title": "Ōgai Mori",
+        "url": "https://snl.no/%C5%8Cgai_Mori"
       },
       {
-        "category": "Samfunnsgeografiske prosesser",
-        "title": "energifattigdom",
-        "url": "https://snl.no/energifattigdom"
+        "category": "Storbritannia og Nord-Irlands litteratur på 1700-tallet",
+        "title": "Sarah Trimmer",
+        "url": "https://snl.no/Sarah_Trimmer"
       }
     ]
   }

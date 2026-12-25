@@ -17911,5 +17911,88 @@
         "url": "https://snl.no/energifattigdom"
       }
     ]
+  },
+  "2026-12-25": {
+    "Mest lest i går": [
+      {
+        "category": "Europeiske filmer og tv-serier",
+        "title": "Tre nøtter til Askepott",
+        "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott"
+      },
+      {
+        "category": "Norsk barne- og ungdomslitteratur før 2000",
+        "title": "Reisen til julestjernen",
+        "url": "https://snl.no/Reisen_til_julestjernen"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Norske fotballspillere",
+        "title": "Erik Solér",
+        "url": "https://snl.no/Erik_Sol%C3%A9r"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Europeiske filmskuespillere",
+        "title": "Libuše Šafránková",
+        "url": "https://snl.no/Libu%C5%A1e_%C5%A0afr%C3%A1nkov%C3%A1"
+      },
+      {
+        "category": "Kor og vokalensembler",
+        "title": "Sølvguttene",
+        "url": "https://snl.no/S%C3%B8lvguttene"
+      },
+      {
+        "category": "Norske skuespillere",
+        "title": "Knut Risan",
+        "url": "https://snl.no/Knut_Risan"
+      },
+      {
+        "category": "Frankrike på 1900-tallet",
+        "title": "Oradour-sur-Glane",
+        "url": "https://snl.no/Oradour-sur-Glane"
+      },
+      {
+        "category": "Verk i norsk litteratur",
+        "title": "Bør Børson",
+        "url": "https://snl.no/B%C3%B8r_B%C3%B8rson"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Internasjonal samtidsmusikk",
+        "title": "Hans Abrahamsen",
+        "url": "https://snl.no/Hans_Abrahamsen"
+      },
+      {
+        "category": "Internasjonalt miljøsamarbeid",
+        "title": "Det internasjonale naturpanelet – IPBES",
+        "url": "https://snl.no/Det_internasjonale_naturpanelet_-_IPBES"
+      },
+      {
+        "category": "Leksikonfag",
+        "title": "Aschehougs konversasjonsleksikon",
+        "url": "https://snl.no/Aschehougs_konversasjonsleksikon"
+      },
+      {
+        "category": "Japans litteratur",
+        "title": "Ōgai Mori",
+        "url": "https://snl.no/%C5%8Cgai_Mori"
+      },
+      {
+        "category": "Storbritannia og Nord-Irlands litteratur på 1700-tallet",
+        "title": "Sarah Trimmer",
+        "url": "https://snl.no/Sarah_Trimmer"
+      }
+    ]
   }
 }
