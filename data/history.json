@@ -17994,5 +17994,88 @@
         "url": "https://snl.no/Sarah_Trimmer"
       }
     ]
+  },
+  "2026-12-26": {
+    "Mest lest i går": [
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Norske filmer og TV-serier",
+        "title": "Tante Pose",
+        "url": "https://snl.no/Tante_Pose"
+      },
+      {
+        "category": "Europeiske filmer og tv-serier",
+        "title": "Tre nøtter til Askepott",
+        "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott"
+      },
+      {
+        "category": "Norsk barne- og ungdomslitteratur før 2000",
+        "title": "Reisen til julestjernen",
+        "url": "https://snl.no/Reisen_til_julestjernen"
+      },
+      {
+        "category": "Folkelige skikker og tradisjoner",
+        "title": "jul",
+        "url": "https://snl.no/jul"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Norske skuespillere",
+        "title": "Unni Bernhoft",
+        "url": "https://snl.no/Unni_Bernhoft"
+      },
+      {
+        "category": "Norske filmer og TV-serier",
+        "title": "Fjols til fjells",
+        "url": "https://snl.no/Fjols_til_fjells"
+      },
+      {
+        "category": "Norske entreprenører og næringslivsledere",
+        "title": "Ole Enger",
+        "url": "https://snl.no/Ole_Enger"
+      },
+      {
+        "category": "Norsk barne- og ungdomslitteratur før 2000",
+        "title": "Stompa",
+        "url": "https://snl.no/Stompa"
+      },
+      {
+        "category": "Norske skuespillere",
+        "title": "Odd Borg",
+        "url": "https://snl.no/Odd_Borg"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Odontologi",
+        "title": "tannrengjøring",
+        "url": "https://sml.snl.no/tannrengj%C3%B8ring"
+      },
+      {
+        "category": "Energetiske materialer og sprengningsteknikk",
+        "title": "heksogen",
+        "url": "https://snl.no/heksogen"
+      },
+      {
+        "category": "Tysklands litteratur 1950–2000",
+        "title": "Sarah Kirsch",
+        "url": "https://snl.no/Sarah_Kirsch"
+      },
+      {
+        "category": "Østerrikes nyere litteratur",
+        "title": "George Tabori",
+        "url": "https://snl.no/George_Tabori"
+      },
+      {
+        "category": "Ugandas samtidshistorie",
+        "title": "Ugandas utenrikspolitikk",
+        "url": "https://snl.no/Ugandas_utenrikspolitikk"
+      }
+    ]
   }
 }
