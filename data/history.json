@@ -18077,5 +18077,88 @@
         "url": "https://snl.no/Ugandas_utenrikspolitikk"
       }
     ]
+  },
+  "2026-12-27": {
+    "Mest lest i går": [
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Merkedager",
+        "title": "Boxing Day",
+        "url": "https://snl.no/Boxing_Day"
+      },
+      {
+        "category": "Ondartede blodsykdommer",
+        "title": "hemofagocytisk lymfohistiocytose – HLH",
+        "url": "https://sml.snl.no/hemofagocytisk_lymfohistiocytose_-_HLH"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Vind og atmosfæriske bølger",
+        "title": "Beauforts vindskala",
+        "url": "https://snl.no/Beauforts_vindskala"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Råvarer",
+        "title": "sildolje",
+        "url": "https://snl.no/sildolje"
+      },
+      {
+        "category": "Uttrykk og ordtak",
+        "title": "ordspill",
+        "url": "https://snl.no/ordspill"
+      },
+      {
+        "category": "Merkedager",
+        "title": "staffansdagen",
+        "url": "https://snl.no/staffansdagen"
+      },
+      {
+        "category": "Folketro",
+        "title": "andre juledag",
+        "url": "https://snl.no/andre_juledag"
+      },
+      {
+        "category": "Jernbane og sporvei",
+        "title": "Tretten-ulykken",
+        "url": "https://snl.no/Tretten-ulykken"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Norske kunstinstitusjoner",
+        "title": "Kunstnernes Hus",
+        "url": "https://snl.no/Kunstnernes_Hus"
+      },
+      {
+        "category": "Energetiske materialer og sprengningsteknikk",
+        "title": "pikrinsyre",
+        "url": "https://snl.no/pikrinsyre"
+      },
+      {
+        "category": "Biografier i luftfart",
+        "title": "Wiley Post",
+        "url": "https://snl.no/Wiley_Post"
+      },
+      {
+        "category": "Norske språkforskere og språkfolk",
+        "title": "Kjartan Ottosson",
+        "url": "https://snl.no/Kjartan_Ottosson"
+      },
+      {
+        "category": "Frisør, blomster, interiør og eksponeringsdesign",
+        "title": "profileringsdesigner",
+        "url": "https://snl.no/profileringsdesigner"
+      }
+    ]
   }
 }
