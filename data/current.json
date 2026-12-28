@@ -1,85 +1,85 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "categories": {
     "Mest lest i går": [
-      {
-        "category": "Pornografi",
-        "title": "Pornhub",
-        "url": "https://snl.no/Pornhub"
-      },
-      {
-        "category": "Merkedager",
-        "title": "Boxing Day",
-        "url": "https://snl.no/Boxing_Day"
-      },
-      {
-        "category": "Ondartede blodsykdommer",
-        "title": "hemofagocytisk lymfohistiocytose – HLH",
-        "url": "https://sml.snl.no/hemofagocytisk_lymfohistiocytose_-_HLH"
-      },
       {
         "category": "Norges historie fra 1940 til 1945",
         "title": "Henry Rinnan",
         "url": "https://snl.no/Henry_Rinnan"
       },
       {
-        "category": "Vind og atmosfæriske bølger",
-        "title": "Beauforts vindskala",
-        "url": "https://snl.no/Beauforts_vindskala"
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Norske filmer og TV-serier",
+        "title": "Laila – spillefilm",
+        "url": "https://snl.no/Laila_-_spillefilm"
+      },
+      {
+        "category": "Argentinas geografi",
+        "title": "Patagonia",
+        "url": "https://snl.no/Patagonia"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Rinnanbanden",
+        "url": "https://snl.no/Rinnanbanden"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Råvarer",
-        "title": "sildolje",
-        "url": "https://snl.no/sildolje"
+        "category": "Turisthytter",
+        "title": "Sota Sæter",
+        "url": "https://snl.no/Sota_S%C3%A6ter"
       },
       {
-        "category": "Uttrykk og ordtak",
-        "title": "ordspill",
-        "url": "https://snl.no/ordspill"
+        "category": "Biografier medisinsk historie",
+        "title": "Per Fugelli",
+        "url": "https://snl.no/Per_Fugelli"
       },
       {
-        "category": "Merkedager",
-        "title": "staffansdagen",
-        "url": "https://snl.no/staffansdagen"
+        "category": "Forsvar i verden",
+        "title": "Cubas forsvar",
+        "url": "https://snl.no/Cubas_forsvar"
       },
       {
-        "category": "Folketro",
-        "title": "andre juledag",
-        "url": "https://snl.no/andre_juledag"
+        "category": "Skyer og nedbør",
+        "title": "perlemorskyer",
+        "url": "https://snl.no/perlemorskyer"
       },
       {
-        "category": "Jernbane og sporvei",
-        "title": "Tretten-ulykken",
-        "url": "https://snl.no/Tretten-ulykken"
+        "category": "Ondartede blodsykdommer",
+        "title": "hemofagocytisk lymfohistiocytose – HLH",
+        "url": "https://sml.snl.no/hemofagocytisk_lymfohistiocytose_-_HLH"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Norske kunstinstitusjoner",
-        "title": "Kunstnernes Hus",
-        "url": "https://snl.no/Kunstnernes_Hus"
+        "category": "Internasjonal samtidskunst",
+        "title": "Bernd & Hilla Becher",
+        "url": "https://snl.no/Bernd_&_Hilla_Becher"
       },
       {
-        "category": "Energetiske materialer og sprengningsteknikk",
-        "title": "pikrinsyre",
-        "url": "https://snl.no/pikrinsyre"
+        "category": "Litteraturtidsskrifter",
+        "title": "Syn og Segn",
+        "url": "https://snl.no/Syn_og_Segn"
       },
       {
-        "category": "Biografier i luftfart",
-        "title": "Wiley Post",
-        "url": "https://snl.no/Wiley_Post"
+        "category": "Biografier medisinsk historie",
+        "title": "Jacob Munch Heiberg",
+        "url": "https://snl.no/Jacob_Munch_Heiberg"
       },
       {
-        "category": "Norske språkforskere og språkfolk",
-        "title": "Kjartan Ottosson",
-        "url": "https://snl.no/Kjartan_Ottosson"
+        "category": "Folkemusikk",
+        "title": "Kåre Korneliussen",
+        "url": "https://snl.no/K%C3%A5re_Korneliussen"
       },
       {
-        "category": "Frisør, blomster, interiør og eksponeringsdesign",
-        "title": "profileringsdesigner",
-        "url": "https://snl.no/profileringsdesigner"
+        "category": "Nanoteknologi",
+        "title": "hydrovoltaikk",
+        "url": "https://snl.no/hydrovoltaikk"
       }
     ]
   }

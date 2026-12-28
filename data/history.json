@@ -18160,5 +18160,88 @@
         "url": "https://snl.no/profileringsdesigner"
       }
     ]
+  },
+  "2026-12-28": {
+    "Mest lest i går": [
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Norske filmer og TV-serier",
+        "title": "Laila – spillefilm",
+        "url": "https://snl.no/Laila_-_spillefilm"
+      },
+      {
+        "category": "Argentinas geografi",
+        "title": "Patagonia",
+        "url": "https://snl.no/Patagonia"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Rinnanbanden",
+        "url": "https://snl.no/Rinnanbanden"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Turisthytter",
+        "title": "Sota Sæter",
+        "url": "https://snl.no/Sota_S%C3%A6ter"
+      },
+      {
+        "category": "Biografier medisinsk historie",
+        "title": "Per Fugelli",
+        "url": "https://snl.no/Per_Fugelli"
+      },
+      {
+        "category": "Forsvar i verden",
+        "title": "Cubas forsvar",
+        "url": "https://snl.no/Cubas_forsvar"
+      },
+      {
+        "category": "Skyer og nedbør",
+        "title": "perlemorskyer",
+        "url": "https://snl.no/perlemorskyer"
+      },
+      {
+        "category": "Ondartede blodsykdommer",
+        "title": "hemofagocytisk lymfohistiocytose – HLH",
+        "url": "https://sml.snl.no/hemofagocytisk_lymfohistiocytose_-_HLH"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Internasjonal samtidskunst",
+        "title": "Bernd & Hilla Becher",
+        "url": "https://snl.no/Bernd_&_Hilla_Becher"
+      },
+      {
+        "category": "Litteraturtidsskrifter",
+        "title": "Syn og Segn",
+        "url": "https://snl.no/Syn_og_Segn"
+      },
+      {
+        "category": "Biografier medisinsk historie",
+        "title": "Jacob Munch Heiberg",
+        "url": "https://snl.no/Jacob_Munch_Heiberg"
+      },
+      {
+        "category": "Folkemusikk",
+        "title": "Kåre Korneliussen",
+        "url": "https://snl.no/K%C3%A5re_Korneliussen"
+      },
+      {
+        "category": "Nanoteknologi",
+        "title": "hydrovoltaikk",
+        "url": "https://snl.no/hydrovoltaikk"
+      }
+    ]
   }
 }
