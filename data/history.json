@@ -18243,5 +18243,88 @@
         "url": "https://snl.no/hydrovoltaikk"
       }
     ]
+  },
+  "2026-12-29": {
+    "Mest lest i går": [
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Skyer og nedbør",
+        "title": "perlemorskyer",
+        "url": "https://snl.no/perlemorskyer"
+      },
+      {
+        "category": "Cubas historie",
+        "title": "Grisebukta",
+        "url": "https://snl.no/Grisebukta"
+      },
+      {
+        "category": "Cubas samtidshistorie",
+        "title": "Cuba",
+        "url": "https://snl.no/Cuba"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Venezuelas samtidshistorie",
+        "title": "Delcy Rodríguez",
+        "url": "https://snl.no/Delcy_Rodr%C3%ADguez"
+      },
+      {
+        "category": "Skyer og nedbør",
+        "title": "iriserende skyer",
+        "url": "https://snl.no/iriserende_skyer"
+      },
+      {
+        "category": "Cubas samtidshistorie",
+        "title": "Cubas befolkning",
+        "url": "https://snl.no/Cubas_befolkning"
+      },
+      {
+        "category": "Cubas historie",
+        "title": "Fulgencio Batista",
+        "url": "https://snl.no/Fulgencio_Batista"
+      },
+      {
+        "category": "Cubas samtidshistorie",
+        "title": "Presidenter i Cuba",
+        "url": "https://snl.no/Presidenter_i_Cuba"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Frankrikes nyere litteratur",
+        "title": "Andrée Chedid",
+        "url": "https://snl.no/Andr%C3%A9e_Chedid"
+      },
+      {
+        "category": "Svalbard",
+        "title": "Nathorst Land",
+        "url": "https://snl.no/Nathorst_Land"
+      },
+      {
+        "category": "Militant islamisme",
+        "title": "Ayman al-Zawahiri",
+        "url": "https://snl.no/Ayman_al-Zawahiri"
+      },
+      {
+        "category": "Andre militære flytyper",
+        "title": "Aero Delfin",
+        "url": "https://snl.no/Aero_Delfin"
+      },
+      {
+        "category": "Det gamle Egypt",
+        "title": "Osirismyten",
+        "url": "https://snl.no/Osirismyten"
+      }
+    ]
   }
 }
