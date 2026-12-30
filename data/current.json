@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "categories": {
     "Mest lest i går": [
       {
@@ -13,73 +13,73 @@
         "url": "https://snl.no/perlemorskyer"
       },
       {
-        "category": "Cubas historie",
-        "title": "Grisebukta",
-        "url": "https://snl.no/Grisebukta"
-      },
-      {
-        "category": "Cubas samtidshistorie",
-        "title": "Cuba",
-        "url": "https://snl.no/Cuba"
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Rinnanbanden",
+        "url": "https://snl.no/Rinnanbanden"
       },
       {
         "category": "Pornografi",
         "title": "Pornhub",
         "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Cubas samtidshistorie",
+        "title": "Cuba",
+        "url": "https://snl.no/Cuba"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Venezuelas samtidshistorie",
-        "title": "Delcy Rodríguez",
-        "url": "https://snl.no/Delcy_Rodr%C3%ADguez"
+        "category": "Erteblomstfamilien",
+        "title": "Abrus",
+        "url": "https://snl.no/Abrus"
+      },
+      {
+        "category": "Zoologer",
+        "title": "Per Bergan",
+        "url": "https://snl.no/Per_Bergan"
+      },
+      {
+        "category": "Sjakk",
+        "title": "lynsjakk",
+        "url": "https://snl.no/lynsjakk"
+      },
+      {
+        "category": "Håndverk, design og produktutvikling",
+        "title": "gullsmed",
+        "url": "https://snl.no/gullsmed"
       },
       {
         "category": "Skyer og nedbør",
-        "title": "iriserende skyer",
-        "url": "https://snl.no/iriserende_skyer"
-      },
-      {
-        "category": "Cubas samtidshistorie",
-        "title": "Cubas befolkning",
-        "url": "https://snl.no/Cubas_befolkning"
-      },
-      {
-        "category": "Cubas historie",
-        "title": "Fulgencio Batista",
-        "url": "https://snl.no/Fulgencio_Batista"
-      },
-      {
-        "category": "Cubas samtidshistorie",
-        "title": "Presidenter i Cuba",
-        "url": "https://snl.no/Presidenter_i_Cuba"
+        "title": "nattlysende skyer",
+        "url": "https://snl.no/nattlysende_skyer"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Frankrikes nyere litteratur",
-        "title": "Andrée Chedid",
-        "url": "https://snl.no/Andr%C3%A9e_Chedid"
+        "category": "Internasjonale tegnekunstnere",
+        "title": "Herluf Jensenius",
+        "url": "https://snl.no/Herluf_Jensenius"
       },
       {
-        "category": "Svalbard",
-        "title": "Nathorst Land",
-        "url": "https://snl.no/Nathorst_Land"
+        "category": "Internasjonale klassiske komponister og verker 1950–2000",
+        "title": "Karlheinz Stockhausen",
+        "url": "https://snl.no/Karlheinz_Stockhausen"
       },
       {
-        "category": "Militant islamisme",
-        "title": "Ayman al-Zawahiri",
-        "url": "https://snl.no/Ayman_al-Zawahiri"
+        "category": "Klesplagg",
+        "title": "munnbind",
+        "url": "https://snl.no/munnbind"
       },
       {
-        "category": "Andre militære flytyper",
-        "title": "Aero Delfin",
-        "url": "https://snl.no/Aero_Delfin"
+        "category": "Alminnelig forvaltningsrett",
+        "title": "forsøksloven",
+        "url": "https://snl.no/fors%C3%B8ksloven"
       },
       {
-        "category": "Det gamle Egypt",
-        "title": "Osirismyten",
-        "url": "https://snl.no/Osirismyten"
+        "category": "Den tyske okkupasjonsmakten",
+        "title": "Carlo Otte",
+        "url": "https://snl.no/Carlo_Otte"
       }
     ]
   }

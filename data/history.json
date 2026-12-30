@@ -18326,5 +18326,88 @@
         "url": "https://snl.no/Osirismyten"
       }
     ]
+  },
+  "2026-12-30": {
+    "Mest lest i går": [
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Skyer og nedbør",
+        "title": "perlemorskyer",
+        "url": "https://snl.no/perlemorskyer"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Rinnanbanden",
+        "url": "https://snl.no/Rinnanbanden"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Cubas samtidshistorie",
+        "title": "Cuba",
+        "url": "https://snl.no/Cuba"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Erteblomstfamilien",
+        "title": "Abrus",
+        "url": "https://snl.no/Abrus"
+      },
+      {
+        "category": "Zoologer",
+        "title": "Per Bergan",
+        "url": "https://snl.no/Per_Bergan"
+      },
+      {
+        "category": "Sjakk",
+        "title": "lynsjakk",
+        "url": "https://snl.no/lynsjakk"
+      },
+      {
+        "category": "Håndverk, design og produktutvikling",
+        "title": "gullsmed",
+        "url": "https://snl.no/gullsmed"
+      },
+      {
+        "category": "Skyer og nedbør",
+        "title": "nattlysende skyer",
+        "url": "https://snl.no/nattlysende_skyer"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Internasjonale tegnekunstnere",
+        "title": "Herluf Jensenius",
+        "url": "https://snl.no/Herluf_Jensenius"
+      },
+      {
+        "category": "Internasjonale klassiske komponister og verker 1950–2000",
+        "title": "Karlheinz Stockhausen",
+        "url": "https://snl.no/Karlheinz_Stockhausen"
+      },
+      {
+        "category": "Klesplagg",
+        "title": "munnbind",
+        "url": "https://snl.no/munnbind"
+      },
+      {
+        "category": "Alminnelig forvaltningsrett",
+        "title": "forsøksloven",
+        "url": "https://snl.no/fors%C3%B8ksloven"
+      },
+      {
+        "category": "Den tyske okkupasjonsmakten",
+        "title": "Carlo Otte",
+        "url": "https://snl.no/Carlo_Otte"
+      }
+    ]
   }
 }
