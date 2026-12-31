@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "categories": {
     "Mest lest i går": [
       {
@@ -8,14 +8,14 @@
         "url": "https://snl.no/Henry_Rinnan"
       },
       {
-        "category": "Skyer og nedbør",
-        "title": "perlemorskyer",
-        "url": "https://snl.no/perlemorskyer"
-      },
-      {
         "category": "Norges historie fra 1940 til 1945",
         "title": "Rinnanbanden",
         "url": "https://snl.no/Rinnanbanden"
+      },
+      {
+        "category": "Skyer og nedbør",
+        "title": "perlemorskyer",
+        "url": "https://snl.no/perlemorskyer"
       },
       {
         "category": "Pornografi",
@@ -23,21 +23,26 @@
         "url": "https://snl.no/Pornhub"
       },
       {
-        "category": "Cubas samtidshistorie",
-        "title": "Cuba",
-        "url": "https://snl.no/Cuba"
+        "category": "Norsk pop og rock",
+        "title": "Vazelina Bilopphøggers",
+        "url": "https://snl.no/Vazelina_Bilopph%C3%B8ggers"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Erteblomstfamilien",
-        "title": "Abrus",
-        "url": "https://snl.no/Abrus"
+        "category": "Hodeplagg",
+        "title": "hodeplagg",
+        "url": "https://snl.no/hodeplagg"
       },
       {
-        "category": "Zoologer",
-        "title": "Per Bergan",
-        "url": "https://snl.no/Per_Bergan"
+        "category": "Det nye testamentet",
+        "title": "Armageddon",
+        "url": "https://snl.no/Armageddon"
+      },
+      {
+        "category": "Romantikken i norsk billedkunst",
+        "title": "Erik Werenskiold",
+        "url": "https://snl.no/Erik_Werenskiold"
       },
       {
         "category": "Sjakk",
@@ -45,41 +50,36 @@
         "url": "https://snl.no/lynsjakk"
       },
       {
-        "category": "Håndverk, design og produktutvikling",
-        "title": "gullsmed",
-        "url": "https://snl.no/gullsmed"
-      },
-      {
-        "category": "Skyer og nedbør",
-        "title": "nattlysende skyer",
-        "url": "https://snl.no/nattlysende_skyer"
+        "category": "Sjakk",
+        "title": "en passant",
+        "url": "https://snl.no/en_passant"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Internasjonale tegnekunstnere",
-        "title": "Herluf Jensenius",
-        "url": "https://snl.no/Herluf_Jensenius"
+        "category": "USAs litteratur 1950–2000",
+        "title": "Donald Barthelme",
+        "url": "https://snl.no/Donald_Barthelme"
       },
       {
-        "category": "Internasjonale klassiske komponister og verker 1950–2000",
-        "title": "Karlheinz Stockhausen",
-        "url": "https://snl.no/Karlheinz_Stockhausen"
+        "category": "Bolivias samtidshistorie",
+        "title": "Evo Morales",
+        "url": "https://snl.no/Evo_Morales"
       },
       {
-        "category": "Klesplagg",
-        "title": "munnbind",
-        "url": "https://snl.no/munnbind"
+        "category": "Internasjonale klassiske komponister og verker i barokken",
+        "title": "Henry Purcell",
+        "url": "https://snl.no/Henry_Purcell"
       },
       {
-        "category": "Alminnelig forvaltningsrett",
-        "title": "forsøksloven",
-        "url": "https://snl.no/fors%C3%B8ksloven"
+        "category": "Rublomslekta",
+        "title": "rublom",
+        "url": "https://snl.no/rublom"
       },
       {
-        "category": "Den tyske okkupasjonsmakten",
-        "title": "Carlo Otte",
-        "url": "https://snl.no/Carlo_Otte"
+        "category": "Geometriske figurer",
+        "title": "rettvinklet trekant",
+        "url": "https://snl.no/rettvinklet_trekant"
       }
     ]
   }
