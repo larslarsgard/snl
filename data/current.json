@@ -1,21 +1,11 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "categories": {
     "Mest lest i går": [
       {
         "category": "Norges historie fra 1940 til 1945",
         "title": "Henry Rinnan",
         "url": "https://snl.no/Henry_Rinnan"
-      },
-      {
-        "category": "Norges historie fra 1940 til 1945",
-        "title": "Rinnanbanden",
-        "url": "https://snl.no/Rinnanbanden"
-      },
-      {
-        "category": "Skyer og nedbør",
-        "title": "perlemorskyer",
-        "url": "https://snl.no/perlemorskyer"
       },
       {
         "category": "Pornografi",
@@ -26,60 +16,70 @@
         "category": "Norsk pop og rock",
         "title": "Vazelina Bilopphøggers",
         "url": "https://snl.no/Vazelina_Bilopph%C3%B8ggers"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Rinnanbanden",
+        "url": "https://snl.no/Rinnanbanden"
+      },
+      {
+        "category": "Tidsregning",
+        "title": "nyttårsaften",
+        "url": "https://snl.no/nytt%C3%A5rsaften"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Hodeplagg",
-        "title": "hodeplagg",
-        "url": "https://snl.no/hodeplagg"
+        "category": "Sosiolingvistikk",
+        "title": "målføre",
+        "url": "https://snl.no/m%C3%A5lf%C3%B8re"
       },
       {
-        "category": "Det nye testamentet",
-        "title": "Armageddon",
-        "url": "https://snl.no/Armageddon"
+        "category": "Norske ord og uttrykk",
+        "title": "drott",
+        "url": "https://snl.no/drott"
       },
       {
-        "category": "Romantikken i norsk billedkunst",
-        "title": "Erik Werenskiold",
-        "url": "https://snl.no/Erik_Werenskiold"
+        "category": "Storbritannia og Nord-Irlands litteratur på 1700-tallet",
+        "title": "Auld Lang Syne",
+        "url": "https://snl.no/Auld_Lang_Syne"
       },
       {
-        "category": "Sjakk",
-        "title": "lynsjakk",
-        "url": "https://snl.no/lynsjakk"
+        "category": "Norske diplomater",
+        "title": "Cecilie Annette Willoch",
+        "url": "https://snl.no/Cecilie_Annette_Willoch"
       },
       {
-        "category": "Sjakk",
-        "title": "en passant",
-        "url": "https://snl.no/en_passant"
+        "category": "Nasjonalsanger",
+        "title": "Ja, vi elsker dette landet",
+        "url": "https://snl.no/Ja,_vi_elsker_dette_landet"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "USAs litteratur 1950–2000",
-        "title": "Donald Barthelme",
-        "url": "https://snl.no/Donald_Barthelme"
+        "category": "Storbritannia og Nord-Irlands litteratur på 1800-tallet",
+        "title": "Margaret Oliphant",
+        "url": "https://snl.no/Margaret_Oliphant"
       },
       {
-        "category": "Bolivias samtidshistorie",
-        "title": "Evo Morales",
-        "url": "https://snl.no/Evo_Morales"
+        "category": "Leksikonfag",
+        "title": "Gyldendals konversasjonsleksikon",
+        "url": "https://snl.no/Gyldendals_konversasjonsleksikon"
       },
       {
-        "category": "Internasjonale klassiske komponister og verker i barokken",
-        "title": "Henry Purcell",
-        "url": "https://snl.no/Henry_Purcell"
+        "category": "Fotohistoriske biografier",
+        "title": "Lotten von Düben",
+        "url": "https://snl.no/Lotten_von_D%C3%BCben"
       },
       {
-        "category": "Rublomslekta",
-        "title": "rublom",
-        "url": "https://snl.no/rublom"
+        "category": "USAs historie 1920–1960",
+        "title": "Great Society",
+        "url": "https://snl.no/Great_Society"
       },
       {
-        "category": "Geometriske figurer",
-        "title": "rettvinklet trekant",
-        "url": "https://snl.no/rettvinklet_trekant"
+        "category": "Verdensmusikk",
+        "title": "forró",
+        "url": "https://snl.no/forr%C3%B3"
       }
     ]
   }

@@ -18492,5 +18492,88 @@
         "url": "https://snl.no/rettvinklet_trekant"
       }
     ]
+  },
+  "2027-01-01": {
+    "Mest lest i går": [
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Henry Rinnan",
+        "url": "https://snl.no/Henry_Rinnan"
+      },
+      {
+        "category": "Pornografi",
+        "title": "Pornhub",
+        "url": "https://snl.no/Pornhub"
+      },
+      {
+        "category": "Norsk pop og rock",
+        "title": "Vazelina Bilopphøggers",
+        "url": "https://snl.no/Vazelina_Bilopph%C3%B8ggers"
+      },
+      {
+        "category": "Norges historie fra 1940 til 1945",
+        "title": "Rinnanbanden",
+        "url": "https://snl.no/Rinnanbanden"
+      },
+      {
+        "category": "Tidsregning",
+        "title": "nyttårsaften",
+        "url": "https://snl.no/nytt%C3%A5rsaften"
+      }
+    ],
+    "Uvanlig mye lest": [
+      {
+        "category": "Sosiolingvistikk",
+        "title": "målføre",
+        "url": "https://snl.no/m%C3%A5lf%C3%B8re"
+      },
+      {
+        "category": "Norske ord og uttrykk",
+        "title": "drott",
+        "url": "https://snl.no/drott"
+      },
+      {
+        "category": "Storbritannia og Nord-Irlands litteratur på 1700-tallet",
+        "title": "Auld Lang Syne",
+        "url": "https://snl.no/Auld_Lang_Syne"
+      },
+      {
+        "category": "Norske diplomater",
+        "title": "Cecilie Annette Willoch",
+        "url": "https://snl.no/Cecilie_Annette_Willoch"
+      },
+      {
+        "category": "Nasjonalsanger",
+        "title": "Ja, vi elsker dette landet",
+        "url": "https://snl.no/Ja,_vi_elsker_dette_landet"
+      }
+    ],
+    "Sørgelig lite lest": [
+      {
+        "category": "Storbritannia og Nord-Irlands litteratur på 1800-tallet",
+        "title": "Margaret Oliphant",
+        "url": "https://snl.no/Margaret_Oliphant"
+      },
+      {
+        "category": "Leksikonfag",
+        "title": "Gyldendals konversasjonsleksikon",
+        "url": "https://snl.no/Gyldendals_konversasjonsleksikon"
+      },
+      {
+        "category": "Fotohistoriske biografier",
+        "title": "Lotten von Düben",
+        "url": "https://snl.no/Lotten_von_D%C3%BCben"
+      },
+      {
+        "category": "USAs historie 1920–1960",
+        "title": "Great Society",
+        "url": "https://snl.no/Great_Society"
+      },
+      {
+        "category": "Verdensmusikk",
+        "title": "forró",
+        "url": "https://snl.no/forr%C3%B3"
+      }
+    ]
   }
 }
