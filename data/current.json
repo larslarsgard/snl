@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "categories": {
     "Mest lest i går": [
       {
@@ -8,78 +8,78 @@
         "url": "https://snl.no/Henry_Rinnan"
       },
       {
+        "category": "Dykking og undervannsutforskning",
+        "title": "våtdrakt",
+        "url": "https://snl.no/v%C3%A5tdrakt"
+      },
+      {
         "category": "Pornografi",
         "title": "Pornhub",
         "url": "https://snl.no/Pornhub"
       },
       {
-        "category": "Norsk pop og rock",
-        "title": "Vazelina Bilopphøggers",
-        "url": "https://snl.no/Vazelina_Bilopph%C3%B8ggers"
+        "category": "Festmusikk",
+        "title": "Golf – norsk band",
+        "url": "https://snl.no/Golf_-_norsk_band"
       },
       {
         "category": "Norges historie fra 1940 til 1945",
         "title": "Rinnanbanden",
         "url": "https://snl.no/Rinnanbanden"
-      },
-      {
-        "category": "Tidsregning",
-        "title": "nyttårsaften",
-        "url": "https://snl.no/nytt%C3%A5rsaften"
       }
     ],
     "Uvanlig mye lest": [
       {
-        "category": "Sosiolingvistikk",
-        "title": "målføre",
-        "url": "https://snl.no/m%C3%A5lf%C3%B8re"
+        "category": "Dykking og undervannsutforskning",
+        "title": "tørrdrakt",
+        "url": "https://snl.no/t%C3%B8rrdrakt"
       },
       {
-        "category": "Norske ord og uttrykk",
-        "title": "drott",
-        "url": "https://snl.no/drott"
+        "category": "Skøytesport",
+        "title": "Peter Mueller",
+        "url": "https://snl.no/Peter_Mueller"
       },
       {
-        "category": "Storbritannia og Nord-Irlands litteratur på 1700-tallet",
-        "title": "Auld Lang Syne",
-        "url": "https://snl.no/Auld_Lang_Syne"
+        "category": "Fysikere",
+        "title": "Christian Andreas Doppler",
+        "url": "https://snl.no/Christian_Andreas_Doppler"
       },
       {
-        "category": "Norske diplomater",
-        "title": "Cecilie Annette Willoch",
-        "url": "https://snl.no/Cecilie_Annette_Willoch"
+        "category": "Internasjonale klassiske ensembler",
+        "title": "Wienerfilharmonien",
+        "url": "https://snl.no/Wienerfilharmonien"
       },
       {
-        "category": "Nasjonalsanger",
-        "title": "Ja, vi elsker dette landet",
-        "url": "https://snl.no/Ja,_vi_elsker_dette_landet"
+        "category": "Asiatiske kampsporter",
+        "title": "MMA – mixed martial arts",
+        "url": "https://snl.no/MMA_-_mixed_martial_arts"
       }
     ],
     "Sørgelig lite lest": [
       {
-        "category": "Storbritannia og Nord-Irlands litteratur på 1800-tallet",
-        "title": "Margaret Oliphant",
-        "url": "https://snl.no/Margaret_Oliphant"
+        "category": "Skotsk fotball",
+        "title": "Kenny Dalglish",
+        "url": "https://snl.no/Kenny_Dalglish"
       },
       {
-        "category": "Leksikonfag",
-        "title": "Gyldendals konversasjonsleksikon",
-        "url": "https://snl.no/Gyldendals_konversasjonsleksikon"
+        "category": "Kraftselskaper og kraftverk",
+        "title": "Tysso I kraftverk – Kraftmuseet",
+        "url": "https://snl.no/Tysso_I_kraftverk_-_Kraftmuseet"
       },
       {
-        "category": "Fotohistoriske biografier",
-        "title": "Lotten von Düben",
-        "url": "https://snl.no/Lotten_von_D%C3%BCben"
+        "category": "Matematisk analyse",
+        "title": "wavelets",
+        "url": "https://snl.no/wavelets"
       },
       {
-        "category": "USAs historie 1920–1960",
-        "title": "Great Society",
-        "url": "https://snl.no/Great_Society"
+        "category": "Algeries arabiskspråklige litteratur",
+        "title": "Ahlâm Mostaghânemi",
+        "url": "https://snl.no/Ahl%C3%A2m_Mostagh%C3%A2nemi"
       },
       {
-        "category": "Verdensmusikk",
-        "title": "forró",
-        "url": "https://snl.no/forr%C3%B3"
+        "category": "Internasjonal barne- og ungdomslitteratur",
+        "title": "Sara Lundberg",
+        "url": "https://snl.no/Sara_Lundberg"
       }
     ]
   }
